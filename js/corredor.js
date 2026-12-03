@@ -56,18 +56,16 @@ for(const p of PORTAS){
  const m2=m.clone();m2.position.z=1.2;m2.rotation.y=Math.PI;scene.add(m2);}
 
 // no fim do corredor, depois da última turma: um quadro para quem ainda vai entrar, com os créditos embaixo
-{const W=1536,H=1020,cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d');
+{const W=1536,H=900,cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d');
  g.fillStyle='#1f2a22';g.fillRect(0,0,W,H);g.strokeStyle='#8a6a3a';g.lineWidth=26;g.strokeRect(13,13,W-26,H-26);
- g.fillStyle='#f1ede2';g.textAlign='center';g.textBaseline='middle';
- g.font='700 104px "Cabin Sketch"';g.fillText('A próxima porta',W/2,150);g.fillText('pode ser a da sua turma.',W/2,275);
- g.strokeStyle='rgba(241,237,226,.35)';g.lineWidth=3;g.beginPath();g.moveTo(W/2-330,480);g.lineTo(W/2+330,480);g.stroke();   // risco de giz separando os créditos
- g.font='700 68px "Cabin Sketch"';g.fillStyle='#f1ede2';g.fillText('Caminhos Revelados',W/2,570);
- g.font='56px "Patrick Hand"';g.fillStyle='#cfc8b4';
- g.fillText('Luiz Coutinho · @lewislf',W/2,670);g.fillText('Felipe Pedrini · @FeLiPeOLi7',W/2,745);
- g.font='46px "Patrick Hand"';g.fillText('alunos da disciplina Computação e Sociedade,',W/2,840);
- g.fillText('com o professor Saulo Bortolon e a professora Camila Zacche de Aguiar',W/2,905);
+ g.textAlign='center';g.textBaseline='middle';
+ g.font='700 110px "Cabin Sketch"';g.fillStyle='#f1ede2';g.fillText('A próxima porta',W/2,220);g.fillText('pode ser a da sua turma.',W/2,350);
+ // créditos: pequenos e apagados, como anotação de giz no canto de baixo do quadro
+ g.font='40px "Patrick Hand"';g.fillStyle='rgba(207,200,180,.75)';
+ g.fillText('Caminhos Revelados · Luiz Coutinho (@lewislf) e Felipe Pedrini (@FeLiPeOLi7)',W/2,690);
+ g.fillText('Computação e Sociedade · Ufes · prof. Saulo Bortolon e profa. Camila Zacche de Aguiar',W/2,750);
  const t=new THREE.CanvasTexture(cv);t.colorSpace=THREE.NoColorSpace;t.anisotropy=8;
- const m=new THREE.Mesh(new THREE.PlaneGeometry(3.6,2.39),new THREE.MeshBasicMaterial({map:t}));
+ const m=new THREE.Mesh(new THREE.PlaneGeometry(3.6,2.11),new THREE.MeshBasicMaterial({map:t}));
  m.position.set(0,1.62,-Z0-.03);m.rotation.y=Math.PI;scene.add(m);}
 
 /* Há uma sala só, presa na porta de 2015. Dentro da sala de outra turma, as placas que se veem pela porta
