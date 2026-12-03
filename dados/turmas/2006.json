@@ -146,7 +146,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2006/2. Hoje trabalha com negócios ou finanças, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Saiu do curso em 2006/2. Hoje trabalha com negócios ou finanças, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -214,7 +214,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2007/2. Hoje atua fora de TI, na academia, com pesquisa ou pós-graduação, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
+      "Saiu do curso em 2007/2. Hoje faz pesquisa, no Brasil. Fez mestrado. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -255,11 +255,24 @@
       ],
       [
        "Pós-graduação",
-       "nenhuma encontrada"
+       "sim"
       ],
       [
        "Outra graduação",
        "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "sem data",
+       "Fez mestrado"
+      ],
+      [
+       "hoje",
+       "Faz pesquisa"
       ]
      ]
     }
@@ -269,7 +282,9 @@
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "2007",
-    "depois": []
+    "depois": [
+     "pós-graduação"
+    ]
    }
   },
   "A15 - 2006": {
@@ -282,7 +297,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2007/1. Hoje desenvolve software, numa empresa de software, no exterior. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Saiu do curso em 2007/1. Hoje desenvolve software, numa empresa de software, no exterior. Ocupa cargo de liderança. Fez outra graduação. Trajetória localizada, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -327,7 +342,7 @@
       ],
       [
        "Outra graduação",
-       "nenhuma encontrada"
+       "sim"
       ]
      ]
     }
@@ -339,6 +354,7 @@
     "pais": "no exterior",
     "saida": "2007",
     "depois": [
+     "outra graduação",
      "atua em TI"
     ]
    }
@@ -353,7 +369,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2010/1. Hoje dá aula, no Brasil. Fez mestrado. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Saiu do curso em 2010/1. Hoje dá aula, no setor público, no Brasil. Fez mestrado. Fez outra graduação. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -386,7 +402,7 @@
       ],
       [
        "Setor",
-       "fora de TI"
+       "setor público"
       ],
       [
        "País",
@@ -401,10 +417,23 @@
        "sim"
       ]
      ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "sem data",
+       "Fez mestrado"
+      ],
+      [
+       "hoje",
+       "Dá aula"
+      ]
+     ]
     }
    ],
    "cat": {
-    "setor": "fora de TI",
+    "setor": "setor público",
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "2010",
@@ -560,7 +589,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2012/2. Hoje desenvolve software, numa empresa de software. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Saiu do curso em 2012/2. Hoje desenvolve software, numa empresa de software, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -597,7 +626,7 @@
       ],
       [
        "País",
-       "não identificado"
+       "Brasil"
       ],
       [
        "Pós-graduação",
@@ -613,7 +642,7 @@
    "cat": {
     "setor": "indústria de software",
     "cargo": "sem informação",
-    "pais": "sem informação",
+    "pais": "no Brasil",
     "saida": "2012",
     "depois": [
      "atua em TI"
@@ -630,7 +659,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2011/1. Hoje trabalha com TI, numa empresa de software, no exterior. Ocupa cargo de liderança. Trajetória localizada, com confiança média de que é a mesma pessoa. Na escola, ganhou menção honrosa na OBI."
+      "Saiu do curso em 2011/1. Hoje trabalha com TI, numa empresa de software, no exterior. Ocupa cargo de liderança. Trajetória localizada, com confiança alta de que é a mesma pessoa. Na escola, ganhou menção honrosa na OBI."
      ]
     },
     {
@@ -1045,7 +1074,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2012. Depois disso, não foi encontrado em fonte pública."
+      "Formou-se em 2012. O trabalho atual não foi identificado, mas está no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1078,19 +1107,19 @@
       ],
       [
        "Setor",
-       "não identificado"
+       "sem informação"
       ],
       [
        "País",
-       "não identificado"
+       "Brasil"
       ],
       [
        "Pós-graduação",
-       "não identificado"
+       "nenhuma encontrada"
       ],
       [
        "Outra graduação",
-       "não identificado"
+       "nenhuma encontrada"
       ]
      ]
     }
@@ -1098,7 +1127,7 @@
    "cat": {
     "setor": "sem informação",
     "cargo": "sem informação",
-    "pais": "sem informação",
+    "pais": "no Brasil",
     "saida": "2012",
     "depois": []
    }
@@ -1113,7 +1142,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2011. Hoje desenvolve software, numa empresa de software. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Formou-se em 2011. Hoje trabalha com TI, numa empresa de software, no exterior. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1150,7 +1179,7 @@
       ],
       [
        "País",
-       "não identificado"
+       "Alemanha"
       ],
       [
        "Pós-graduação",
@@ -1163,10 +1192,11 @@
      ]
     }
    ],
+   "pais_nome": "Alemanha",
    "cat": {
     "setor": "indústria de software",
     "cargo": "sem informação",
-    "pais": "sem informação",
+    "pais": "no exterior",
     "saida": "2011",
     "depois": [
      "atua em TI"
@@ -1253,7 +1283,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2013. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Fez mestrado. Achado parcial, com confiança média de que é a mesma pessoa."
+      "Formou-se em 2013. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Fez mestrado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1324,7 +1354,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2010. Hoje faz pesquisa, numa empresa de software, no exterior. Faz doutorado. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Formou-se em 2010. Hoje trabalha com TI, numa empresa de software, no exterior. Fez doutorado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1372,6 +1402,23 @@
        "nenhuma encontrada"
       ]
      ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2013",
+       "Fez mestrado"
+      ],
+      [
+       "2025",
+       "Faz pesquisa"
+      ],
+      [
+       "hoje",
+       "Faz doutorado"
+      ]
+     ]
     }
    ],
    "pais_nome": "Reino Unido",
@@ -1396,7 +1443,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2010. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Fez doutorado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Formou-se em 2010. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Fez doutorado. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1467,7 +1514,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2014. Depois disso, não foi encontrado em fonte pública."
+      "Formou-se em 2014. Hoje desenvolve software. Achado parcial, com confiança baixa de que é a mesma pessoa."
      ]
     },
     {
@@ -1500,7 +1547,7 @@
       ],
       [
        "Setor",
-       "não identificado"
+       "sem informação"
       ],
       [
        "País",
@@ -1508,11 +1555,11 @@
       ],
       [
        "Pós-graduação",
-       "não identificado"
+       "nenhuma encontrada"
       ],
       [
        "Outra graduação",
-       "não identificado"
+       "nenhuma encontrada"
       ]
      ]
     }
@@ -1535,7 +1582,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2016. Hoje desenvolve software, em outra área de TI, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Formou-se em 2016. Hoje trabalha com arquitetura de software, numa empresa de software, no Brasil. Trajetória localizada, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -1568,7 +1615,7 @@
       ],
       [
        "Setor",
-       "outra área de TI"
+       "indústria de software"
       ],
       [
        "País",
@@ -1586,7 +1633,7 @@
     }
    ],
    "cat": {
-    "setor": "outra área de TI",
+    "setor": "indústria de software",
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "2016",
@@ -1741,7 +1788,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2011. Hoje trabalha como analista ou técnico de TI, em outra área de TI. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Formou-se em 2011. Hoje trabalha como analista ou técnico de TI, numa empresa de software. Fez mestrado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1774,7 +1821,7 @@
       ],
       [
        "Setor",
-       "outra área de TI"
+       "indústria de software"
       ],
       [
        "País",
@@ -1782,7 +1829,7 @@
       ],
       [
        "Pós-graduação",
-       "nenhuma encontrada"
+       "sim"
       ],
       [
        "Outra graduação",
@@ -1792,11 +1839,12 @@
     }
    ],
    "cat": {
-    "setor": "outra área de TI",
+    "setor": "indústria de software",
     "cargo": "sem informação",
     "pais": "sem informação",
     "saida": "2011",
     "depois": [
+     "pós-graduação",
      "atua em TI"
     ]
    }
@@ -1811,7 +1859,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2010. Hoje desenvolve software, numa empresa de software. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Formou-se em 2010. Hoje desenvolve software, numa empresa de software. Fez mestrado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1852,7 +1900,7 @@
       ],
       [
        "Pós-graduação",
-       "nenhuma encontrada"
+       "sim"
       ],
       [
        "Outra graduação",
@@ -1867,6 +1915,7 @@
     "pais": "sem informação",
     "saida": "2010",
     "depois": [
+     "pós-graduação",
      "atua em TI"
     ]
    }
@@ -1881,7 +1930,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2015. Hoje trabalha com arquitetura de software, numa empresa de software. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Formou-se em 2015. Hoje trabalha com arquitetura de software, numa empresa de software, no Brasil. Fez mestrado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1918,11 +1967,11 @@
       ],
       [
        "País",
-       "não identificado"
+       "Brasil"
       ],
       [
        "Pós-graduação",
-       "nenhuma encontrada"
+       "sim"
       ],
       [
        "Outra graduação",
@@ -1934,9 +1983,10 @@
    "cat": {
     "setor": "indústria de software",
     "cargo": "sem informação",
-    "pais": "sem informação",
+    "pais": "no Brasil",
     "saida": "2015",
     "depois": [
+     "pós-graduação",
      "atua em TI"
     ]
    }
@@ -1951,7 +2001,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2010. Hoje trabalha com TI, no setor financeiro. Trajetória localizada, com confiança baixa de que é a mesma pessoa."
+      "Formou-se em 2010. Hoje trabalha com TI, no setor financeiro. Trajetória localizada, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -2775,7 +2825,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2012. Depois disso, não foi encontrado em fonte pública."
+      "Formou-se em 2012. O trabalho atual não foi identificado, mas está no Brasil. Trajetória localizada, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -2808,19 +2858,19 @@
       ],
       [
        "Setor",
-       "não identificado"
+       "sem informação"
       ],
       [
        "País",
-       "não identificado"
+       "Brasil"
       ],
       [
        "Pós-graduação",
-       "não identificado"
+       "nenhuma encontrada"
       ],
       [
        "Outra graduação",
-       "não identificado"
+       "nenhuma encontrada"
       ]
      ]
     }
@@ -2828,7 +2878,7 @@
    "cat": {
     "setor": "sem informação",
     "cargo": "sem informação",
-    "pais": "sem informação",
+    "pais": "no Brasil",
     "saida": "2012",
     "depois": []
    }
@@ -2909,9 +2959,9 @@
   "formados": 26,
   "evadidos": 16,
   "vinculados": 0,
-  "brasil": 7,
-  "exterior": 3,
-  "semInfo": 32,
+  "brasil": 11,
+  "exterior": 4,
+  "semInfo": 27,
   "saidas": [
    [
     "2006",
@@ -2972,19 +3022,19 @@
   "setores": [
    [
     "indústria de software",
-    7
-   ],
-   [
-    "outra área de TI",
-    2
+    9
    ],
    [
     "setor financeiro",
     1
    ],
    [
+    "setor público",
+    1
+   ],
+   [
     "fora de TI",
-    2
+    1
    ],
    [
     "academia",
@@ -3003,11 +3053,11 @@
    ],
    [
     "pós-graduação",
-    4
+    8
    ],
    [
     "outra graduação",
-    1
+    2
    ]
   ]
  }

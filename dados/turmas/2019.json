@@ -81,7 +81,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2023/1. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Faz mestrado. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Saiu do curso em 2023/1. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Fez ou faz pós-graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -152,7 +152,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2023/1. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
+      "Saiu do curso em 2023/1. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
      ]
     },
     {
@@ -226,7 +226,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2021/2. Hoje atua fora de TI, no Brasil. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Saiu do curso em 2021/2. Hoje trabalha com segurança da informação, no Brasil. Fez outra graduação. Tem trabalho acadêmico publicado. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -296,7 +296,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2019/1. Hoje trabalha na área da saúde, no Brasil. Achado parcial, com confiança baixa de que é a mesma pessoa."
+      "Saiu do curso em 2019/1. Hoje trabalha com segurança da informação, no Brasil. Fez outra graduação. Achado parcial, com confiança baixa de que é a mesma pessoa."
      ]
     },
     {
@@ -325,7 +325,7 @@
      "linhas": [
       [
        "Atua em TI",
-       "não identificado"
+       "não"
       ],
       [
        "Setor",
@@ -341,7 +341,7 @@
       ],
       [
        "Outra graduação",
-       "nenhuma encontrada"
+       "sim"
       ]
      ]
     }
@@ -351,7 +351,9 @@
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "2019",
-    "depois": []
+    "depois": [
+     "outra graduação"
+    ]
    }
   },
   "A12 - 2019": {
@@ -364,7 +366,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2019/1. Hoje trabalha com design ou imagem, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
+      "Saiu do curso em 2019/1. Hoje trabalha com segurança da informação, no Brasil. Achado parcial, com confiança baixa de que é a mesma pessoa."
      ]
     },
     {
@@ -393,7 +395,7 @@
      "linhas": [
       [
        "Atua em TI",
-       "não identificado"
+       "não"
       ],
       [
        "Setor",
@@ -570,7 +572,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2019/2. Hoje atua fora de TI, no Brasil. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Saiu do curso em 2019/2. Hoje atua fora de TI, no setor público, no Brasil. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -603,7 +605,7 @@
       ],
       [
        "Setor",
-       "fora de TI"
+       "setor público"
       ],
       [
        "País",
@@ -621,7 +623,7 @@
     }
    ],
    "cat": {
-    "setor": "fora de TI",
+    "setor": "setor público",
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "2019",
@@ -986,7 +988,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2025. Depois disso, não foi encontrado em fonte pública. Na escola, ganhou medalha de bronze na OBMEP."
+      "Saiu do curso em 2025. O trabalho atual não foi identificado, mas está no Brasil. Tem empresa própria ou é sócio de uma. Achado parcial, com confiança média de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
      ]
     },
     {
@@ -1003,6 +1005,78 @@
       [
        "Faixa de nota no ingresso",
        "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "medalha de bronze na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "bronze",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": []
+   }
+  },
+  "A11 - 2019": {
+   "cod": "A11 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025/1. Depois disso, não foi encontrado em fonte pública. Na escola, ganhou medalha de bronze na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
       ],
       [
        "Olimpíada na escola",
@@ -1048,80 +1122,6 @@
     "depois": []
    }
   },
-  "A11 - 2019": {
-   "cod": "A11 - 2019",
-   "turma": 2019,
-   "desfecho": "saiu do curso",
-   "aberto": true,
-   "verificado": "12/2026",
-   "paginas": [
-    {
-     "titulo": "Quem é",
-     "texto": [
-      "Saiu do curso em 2025/1. Hoje trabalha com arquitetura de software, numa empresa de software. Achado parcial, com confiança baixa de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
-     ]
-    },
-    {
-     "titulo": "No curso",
-     "linhas": [
-      [
-       "Ingresso",
-       "2019/1 · Sisu"
-      ],
-      [
-       "Saída",
-       "2025/1"
-      ],
-      [
-       "Faixa de nota no ingresso",
-       "Q4: entre as notas mais baixas da turma"
-      ],
-      [
-       "Olimpíada na escola",
-       "medalha de bronze na OBMEP"
-      ]
-     ]
-    },
-    {
-     "titulo": "Depois",
-     "linhas": [
-      [
-       "Atua em TI",
-       "sim"
-      ],
-      [
-       "Setor",
-       "indústria de software"
-      ],
-      [
-       "País",
-       "não identificado"
-      ],
-      [
-       "Pós-graduação",
-       "nenhuma encontrada"
-      ],
-      [
-       "Outra graduação",
-       "nenhuma encontrada"
-      ]
-     ]
-    }
-   ],
-   "medalha": {
-    "cor": "bronze",
-    "olimpiada": "OBMEP"
-   },
-   "cat": {
-    "setor": "indústria de software",
-    "cargo": "sem informação",
-    "pais": "sem informação",
-    "saida": "2025",
-    "depois": [
-     "atua em TI"
-    ]
-   }
-  },
   "A51 - 2019": {
    "cod": "A51 - 2019",
    "turma": 2019,
@@ -1132,7 +1132,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2025/1. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Saiu do curso em 2025/1. Hoje desenvolve software, numa empresa de software, no Brasil. Tem empresa própria ou é sócio de uma. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1165,7 +1165,7 @@
       ],
       [
        "Setor",
-       "academia"
+       "indústria de software"
       ],
       [
        "País",
@@ -1183,7 +1183,7 @@
     }
    ],
    "cat": {
-    "setor": "academia",
+    "setor": "indústria de software",
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "2025",
@@ -1340,7 +1340,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2023/1. Hoje atua fora de TI, no Brasil. Fez outra graduação. Achado parcial, com confiança média de que é a mesma pessoa. Na escola, ganhou menção honrosa na OBMEP."
+      "Saiu do curso em 2023/1. Hoje atua fora de TI, no Brasil. Fez outra graduação. Achado parcial, com confiança baixa de que é a mesma pessoa. Na escola, ganhou menção honrosa na OBMEP."
      ]
     },
     {
@@ -1414,7 +1414,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Saiu do curso em 2022/1. Hoje trabalha como analista ou técnico de TI, numa empresa de software, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
+      "Saiu do curso em 2022/1. Hoje trabalha com TI, numa empresa de software, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -1622,7 +1622,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2023. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Formou-se em 2023. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1692,7 +1692,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2022. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Formou-se em 2022. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1810,6 +1810,19 @@
        "nenhuma encontrada"
       ]
      ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2023",
+       "Fez mestrado"
+      ],
+      [
+       "hoje",
+       "Trabalha com dados ou inteligência artificial"
+      ]
+     ]
     }
    ],
    "cat": {
@@ -1903,7 +1916,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2024. Hoje trabalha como analista ou técnico de TI, no setor público, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Formou-se em 2024. Hoje trabalha como analista ou técnico de TI, no setor público, no Brasil. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -1973,7 +1986,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2024. Hoje dá aula, em outra área de TI, no Brasil. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Formou-se em 2024. Hoje dá aula, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -2006,7 +2019,7 @@
       ],
       [
        "Setor",
-       "outra área de TI"
+       "fora de TI"
       ],
       [
        "País",
@@ -2024,7 +2037,7 @@
     }
    ],
    "cat": {
-    "setor": "outra área de TI",
+    "setor": "fora de TI",
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "2024",
@@ -2091,6 +2104,19 @@
        "nenhuma encontrada"
       ]
      ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2023",
+       "Desenvolve software"
+      ],
+      [
+       "2023",
+       "Desenvolve software"
+      ]
+     ]
     }
    ],
    "cat": {
@@ -2113,7 +2139,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2024. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Faz mestrado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Formou-se em 2024. Hoje faz pesquisa, no Brasil. Fez mestrado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -2184,7 +2210,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2025. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Formou-se em 2025. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -2324,7 +2350,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2023. Hoje faz pesquisa. Achado parcial, com confiança média de que é a mesma pessoa."
+      "Formou-se em 2023. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -2361,7 +2387,7 @@
       ],
       [
        "País",
-       "não identificado"
+       "Brasil"
       ],
       [
        "Pós-graduação",
@@ -2377,7 +2403,7 @@
    "cat": {
     "setor": "sem informação",
     "cargo": "sem informação",
-    "pais": "sem informação",
+    "pais": "no Brasil",
     "saida": "2023",
     "depois": [
      "atua em TI"
@@ -2394,7 +2420,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Formou-se em 2024. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Formou-se em 2024. Hoje trabalha com dados ou inteligência artificial, em outra área de TI, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -2427,7 +2453,7 @@
       ],
       [
        "Setor",
-       "sem informação"
+       "outra área de TI"
       ],
       [
        "País",
@@ -2445,7 +2471,7 @@
     }
    ],
    "cat": {
-    "setor": "sem informação",
+    "setor": "outra área de TI",
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "2024",
@@ -2512,6 +2538,19 @@
        "nenhuma encontrada"
       ]
      ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2023",
+       "Fez mestrado"
+      ],
+      [
+       "2024",
+       "Desenvolve software"
+      ]
+     ]
     }
    ],
    "medalha": {
@@ -2539,7 +2578,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -2609,7 +2648,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Ocupa cargo de liderança. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -2747,7 +2786,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -2817,7 +2856,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Tem trabalho acadêmico publicado. Achado parcial, com confiança alta de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
+      "Ainda está no curso. Hoje faz pesquisa, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Tem trabalho acadêmico publicado. Achado parcial, com confiança média de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
      ]
     },
     {
@@ -2891,7 +2930,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje faz pesquisa, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -2961,7 +3000,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje trabalha com TI, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -2978,6 +3017,76 @@
       [
        "Faixa de nota no ingresso",
        "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A50 - 2019": {
+   "cod": "A50 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Tem empresa própria ou é sócio de uma. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
       ],
       [
        "Olimpíada na escola",
@@ -3021,76 +3130,6 @@
     ]
    }
   },
-  "A50 - 2019": {
-   "cod": "A50 - 2019",
-   "turma": 2019,
-   "desfecho": "ainda cursa",
-   "aberto": true,
-   "verificado": "12/2026",
-   "paginas": [
-    {
-     "titulo": "Quem é",
-     "texto": [
-      "Ainda está no curso. Hoje trabalha com TI. Achado parcial, com confiança média de que é a mesma pessoa."
-     ]
-    },
-    {
-     "titulo": "No curso",
-     "linhas": [
-      [
-       "Ingresso",
-       "2019/1 · Sisu"
-      ],
-      [
-       "Saída",
-       "ainda no curso"
-      ],
-      [
-       "Faixa de nota no ingresso",
-       "Q4: entre as notas mais baixas da turma"
-      ],
-      [
-       "Olimpíada na escola",
-       "nenhuma encontrada"
-      ]
-     ]
-    },
-    {
-     "titulo": "Depois",
-     "linhas": [
-      [
-       "Atua em TI",
-       "sim"
-      ],
-      [
-       "Setor",
-       "sem informação"
-      ],
-      [
-       "País",
-       "não identificado"
-      ],
-      [
-       "Pós-graduação",
-       "nenhuma encontrada"
-      ],
-      [
-       "Outra graduação",
-       "nenhuma encontrada"
-      ]
-     ]
-    }
-   ],
-   "cat": {
-    "setor": "sem informação",
-    "cargo": "sem informação",
-    "pais": "sem informação",
-    "saida": "",
-    "depois": [
-     "atua em TI"
-    ]
-   }
-  },
   "A23 - 2019": {
    "cod": "A23 - 2019",
    "turma": 2019,
@@ -3101,7 +3140,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -3171,7 +3210,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje desenvolve software, numa empresa de software, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje desenvolve software, em outra área de TI, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -3204,7 +3243,7 @@
       ],
       [
        "Setor",
-       "indústria de software"
+       "outra área de TI"
       ],
       [
        "País",
@@ -3222,7 +3261,7 @@
     }
    ],
    "cat": {
-    "setor": "indústria de software",
+    "setor": "outra área de TI",
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "",
@@ -3241,7 +3280,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje desenvolve software, numa empresa de software, no Brasil. Tem empresa própria ou é sócio de uma. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje desenvolve software, numa empresa de software, no Brasil. Tem empresa própria ou é sócio de uma. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -3311,7 +3350,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança média de que é a mesma pessoa."
+      "Ainda está no curso. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -3381,7 +3420,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Faz mestrado. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Fez mestrado. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
      ]
     },
     {
@@ -3452,7 +3491,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje faz pesquisa, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança média de que é a mesma pessoa."
      ]
     },
     {
@@ -3485,7 +3524,7 @@
       ],
       [
        "Setor",
-       "sem informação"
+       "academia"
       ],
       [
        "País",
@@ -3503,7 +3542,7 @@
     }
    ],
    "cat": {
-    "setor": "sem informação",
+    "setor": "academia",
     "cargo": "sem informação",
     "pais": "no Brasil",
     "saida": "",
@@ -3522,7 +3561,7 @@
     {
      "titulo": "Quem é",
      "texto": [
-      "Ainda está no curso. Hoje trabalha com TI, numa empresa de software, no Brasil. Tem empresa própria ou é sócio de uma. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+      "Ainda está no curso. Hoje trabalha com segurança da informação, numa empresa de software, no Brasil. Tem empresa própria ou é sócio de uma. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança baixa de que é a mesma pessoa."
      ]
     },
     {
@@ -3588,9 +3627,9 @@
   "formados": 14,
   "evadidos": 22,
   "vinculados": 15,
-  "brasil": 39,
+  "brasil": 42,
   "exterior": 0,
-  "semInfo": 12,
+  "semInfo": 9,
   "saidas": [
    [
     "2019",
@@ -3635,7 +3674,7 @@
    ],
    [
     "outra área de TI",
-    1
+    2
    ],
    [
     "setor financeiro",
@@ -3643,7 +3682,7 @@
    ],
    [
     "setor público",
-    1
+    2
    ],
    [
     "fora de TI",
@@ -3655,14 +3694,14 @@
    ],
    [
     "sem informação",
-    26
+    24
    ]
   ],
   "cargos": [],
   "depois": [
    [
     "atua em TI",
-    35
+    34
    ],
    [
     "pós-graduação",
@@ -3670,7 +3709,7 @@
    ],
    [
     "outra graduação",
-    6
+    7
    ]
   ]
  }

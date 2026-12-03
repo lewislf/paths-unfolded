@@ -56,7 +56,7 @@ FUNCAO = [   # (padrão, o que a pessoa faz); vale o primeiro que casar
     (r'[Ss]egurança|ameaças', 'trabalha com segurança da informação'),
     (r'[Pp]roduct (manager|owner)|analista de negócios|[Aa]nalista técnico de negócios', 'trabalha com gestão de produto'),
     (r'[Aa]rquitet\w+ de (software|soluções|sistemas)|[Aa]rquiteto', 'trabalha com arquitetura de software'),
-    (r'[Dd]esenvolve|[Ee]ngenh\w+ (de software|iOS|full stack)|Software (Engineer|Developer)|[Pp]rogramador|[Pp]rogramação|full stack|front-?end|Android|iOS|mobile|ABAP|\.NET|Java|[Cc]onsultor de sistemas', 'desenvolve software'),
+    (r'[Dd]esenvolv|[Ee]ngenh\w+ (de software|iOS|full stack)|Software (Engineer|Developer)|[Pp]rogramador|[Pp]rogramação|full stack|front-?end|Android|iOS|mobile|ABAP|\.NET|Java|[Cc]onsultor de sistemas', 'desenvolve software'),
     (r'[Aa]nalista (de|judiciário de) (sistemas|TI)|[Tt]écnico (em|de) (TI|informática|tecnologia)|[Aa]nalista de (métricas|automação|TI)|[Ee]specialista (sênior )?de TI', 'trabalha como analista ou técnico de TI'),
     (r'[Ee]ngenh\w+ (de produção|civil|de processos|mecânica)', 'trabalha com engenharia'),
     (r'[Pp]sicólog|[Ee]nfermeir|Medicina', 'trabalha na área da saúde'),
@@ -67,7 +67,7 @@ FUNCAO = [   # (padrão, o que a pessoa faz); vale o primeiro que casar
 LIDERA = r'\bCTO\b|\bCEO\b|[Hh]ead|[Dd]iretor|[Gg]erente|[Cc]oordenador|[Tt]ech lead|Lead Software|[Ll]íder'
 PROPRIO = r'[Ff]undador|[Cc]ofundador|[Ss]ócio|própria|próprio'
 LAB = r'LabES|NEMO|LCAD|Labic|LabTAR|NINFA|[Ll]aboratório|iniciação científica|Fapesp|grupo da Ufes|Núcleo de'
-PUB = r'[Aa]rtigo|IEEE|dblp|SBPO|SIBGRAPI|[Pp]ublic|citações|OpenReview|patente|capítulo|[Ll]ivro sobre'
+PUB = r'[Aa]rtigo|IEEE|dblp|SBPO|SIBGRAPI|[Pp]ublica\w* (acadêmic|científic|em (revista|congresso|anais|periódico))|[Pp]ublicou|citações|OpenReview|patente|capítulo|[Ll]ivro sobre'
 def fatos(t):
     f = next((v for k, v in FUNCAO if re.search(k, t)), '')
     est = ('fez doutorado' if re.search(r'Doutor |[Dd]outorado em (?!andamento)|doutorado em ciências|doutorado na', t) else
@@ -95,6 +95,23 @@ def resumo(p, b, desf, st, pa, achou):   # o "Quem é" da ficha, montado só com
     conf = ('Achado parcial, ' if p['situacao'] == 'parcial' else 'Trajetória localizada, ') + f"com confiança {CONF.get(p['confianca'], 'baixa')} de que é a mesma pessoa."
     return ' '.join(x for x in [curso, hoje, extra, conf] if x)
 
+def passos(lt):   # linha do tempo da 2ª rodada, só com ano e o que fatos() reconhece: empresa, cidade e tema ficam de fora
+    out = []
+    for s in lt:
+        q, o = s.get('quando', ''), s.get('oque', '')
+        if re.search(r'[Ss]aída do curso|[Ii]ngresso', o): continue
+        ano = 'hoje' if re.match(r'[Aa]tual|[Hh]oje', q) else (re.findall(r'(?:19|20)\d\d', q) or [''])[0]
+        if not ano and not re.match(r'[Ss]em data', q): continue
+        ano = ano or 'sem data'
+        fz, lidera, proprio, est, _, _ = fatos(o)
+        oq = (est if re.search(r'[Mm]estrado|[Dd]outorado|[Mm]estre|[Dd]outor', o) and est else
+              'abriu empresa própria' if proprio and ano != 'hoje' else
+              'fez outra graduação' if re.search(r'[Gg]radua\w+ em (?!Ci[êe]ncia da Computa)', o) and not re.search(r'Ufes', o) and ano != 'hoje' else
+              'passou em concurso público' if re.search(r'[Cc]oncurso|[Nn]omead|[Ee]mpossad', o) else
+              ('em cargo de liderança, ' if lidera else '') + fz if fz else 'em cargo de liderança' if lidera else '')
+        if oq and (not out or out[-1][1] != oq): out.append([ano, oq[0].upper() + oq[1:]])
+    return out
+
 for ano in ANOS:
     base = {r['codigo']: r for r in csv.DictReader(open(os.path.join(T, ano, 'base.csv'), encoding='utf-8'))}
     res = json.load(open(os.path.join(T, ano, 'resultado.json'), encoding='utf-8'))
@@ -118,10 +135,11 @@ for ano in ANOS:
                                                            ['Saída', b['saida'] if desf != 'ainda cursa' else 'ainda no curso'],
                                                            ['Faixa de nota no ingresso', fx.get(c, 'sem lista pública com nota')], linha(m)]},
                          {'titulo': 'Depois', 'linhas': [['Atua em TI', ti], ['Setor', st if achou else 'não identificado'],
-                                                         ['País', {'brasil': 'Brasil', 'exterior': pais_de(p['texto_desidentificado']) or 'exterior'}.get(pa, 'não identificado')],
-                                                         ['Pós-graduação', pos], ['Outra graduação', outra]]}],
+                                                         ['País', {'brasil': 'Brasil', 'exterior': pais_de(p.get('pais', '') + ' ' + p['texto_desidentificado']) or 'exterior'}.get(pa, 'não identificado')],
+                                                         ['Pós-graduação', pos], ['Outra graduação', outra]]}]
+                                + ([{'titulo': 'Trajetória', 'linhas': tr}] if len(tr := passos(p.get('linha_do_tempo') or [])) > 1 and achou else []),
                      **({'medalha': m} if m else {}),
-                     **({'pais_nome': pais_de(p['texto_desidentificado']) or 'exterior'} if pa == 'exterior' else {}),
+                     **({'pais_nome': pais_de(p.get('pais', '') + ' ' + p['texto_desidentificado']) or 'exterior'} if pa == 'exterior' else {}),
                      'cat': {'setor': st, 'cargo': SI, 'pais': {'brasil': 'no Brasil', 'exterior': 'no exterior'}.get(pa, SI),
                              'saida': b['saida'][:4] if desf != 'ainda cursa' else '',
                              'depois': [d for d, ok in (('pós-graduação', p['pos']), ('outra graduação', p['outra_graduacao']),
