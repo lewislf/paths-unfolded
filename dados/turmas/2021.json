@@ -1,0 +1,3146 @@
+{
+ "fichas": {
+  "A09 - 2021": {
+   "cod": "A09 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2022/2. Hoje atua fora de TI. Fez outra graduação. Achado parcial, com confiança baixa de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Refugiado Político"
+      ],
+      [
+       "Saída",
+       "2022/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "fora de TI"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "fora de TI",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2022",
+    "depois": [
+     "outra graduação"
+    ]
+   }
+  },
+  "A15 - 2021": {
+   "cod": "A15 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2024/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2024/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2024",
+    "depois": []
+   }
+  },
+  "A11 - 2021": {
+   "cod": "A11 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2021/2. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2021/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2021",
+    "depois": []
+   }
+  },
+  "A27 - 2021": {
+   "cod": "A27 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2022/2. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2022/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2022",
+    "depois": []
+   }
+  },
+  "A41 - 2021": {
+   "cod": "A41 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025/2. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2025",
+    "depois": []
+   }
+  },
+  "A10 - 2021": {
+   "cod": "A10 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2022/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2022/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2022",
+    "depois": []
+   }
+  },
+  "A36 - 2021": {
+   "cod": "A36 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2021/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2021/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2021",
+    "depois": []
+   }
+  },
+  "A44 - 2021": {
+   "cod": "A44 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025/2. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBR."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "medalha de bronze na OBR"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "bronze",
+    "olimpiada": "OBR"
+   },
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A02 - 2021": {
+   "cod": "A02 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2024/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2024/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2024",
+    "depois": []
+   }
+  },
+  "A21 - 2021": {
+   "cod": "A21 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2021/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2021/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2021",
+    "depois": []
+   }
+  },
+  "A05 - 2021": {
+   "cod": "A05 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2021/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2021/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2021",
+    "depois": []
+   }
+  },
+  "A31 - 2021": {
+   "cod": "A31 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2021/1. Depois disso, não foi encontrado em fonte pública. Na escola, ganhou menção honrosa na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2021/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "menção honrosa na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "honra",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2021",
+    "depois": []
+   }
+  },
+  "A01 - 2021": {
+   "cod": "A01 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2021/1. Aparece em outra área de TI, no exterior, sem confirmação do trabalho atual. Achado parcial, com confiança baixa de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2021/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "outra área de TI"
+      ],
+      [
+       "País",
+       "Irlanda"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "pais_nome": "Irlanda",
+   "cat": {
+    "setor": "outra área de TI",
+    "cargo": "sem informação",
+    "pais": "no exterior",
+    "saida": "2021",
+    "depois": []
+   }
+  },
+  "A43 - 2021": {
+   "cod": "A43 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025/1. Depois disso, não foi encontrado em fonte pública. Na escola, ganhou menção honrosa na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "menção honrosa na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "honra",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2025",
+    "depois": []
+   }
+  },
+  "A40 - 2021": {
+   "cod": "A40 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2025",
+    "depois": []
+   }
+  },
+  "A14 - 2021": {
+   "cod": "A14 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2023/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Refugiado Político"
+      ],
+      [
+       "Saída",
+       "2023/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2023",
+    "depois": []
+   }
+  },
+  "A03 - 2021": {
+   "cod": "A03 - 2021",
+   "turma": 2021,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2023/1. Aparece fora de TI, no Brasil, sem confirmação do trabalho atual. Achado parcial, com confiança baixa de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2023/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "fora de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "fora de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": []
+   }
+  },
+  "A16 - 2021": {
+   "cod": "A16 - 2021",
+   "turma": 2021,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2025. Hoje faz pesquisa, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A23 - 2021": {
+   "cod": "A23 - 2021",
+   "turma": 2021,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2025. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação. Tem trabalho acadêmico publicado. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2025",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A12 - 2021": {
+   "cod": "A12 - 2021",
+   "turma": 2021,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2025. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A08 - 2021": {
+   "cod": "A08 - 2021",
+   "turma": 2021,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2025. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Faz mestrado. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A38 - 2021": {
+   "cod": "A38 - 2021",
+   "turma": 2021,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2025. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Faz mestrado. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A29 - 2021": {
+   "cod": "A29 - 2021",
+   "turma": 2021,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2025. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "medalha de bronze na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "bronze",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A34 - 2021": {
+   "cod": "A34 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A33 - 2021": {
+   "cod": "A33 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A24 - 2021": {
+   "cod": "A24 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa. Na escola, ganhou menção honrosa na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "menção honrosa na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "honra",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A42 - 2021": {
+   "cod": "A42 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha como analista ou técnico de TI, em outra área de TI. Achado parcial, com confiança baixa de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "outra área de TI"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "outra área de TI",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A19 - 2021": {
+   "cod": "A19 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. O trabalho atual não foi identificado, mas está no Brasil. Achado parcial, com confiança média de que é a mesma pessoa. Na escola, ganhou menção honrosa na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "menção honrosa na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "honra",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A07 - 2021": {
+   "cod": "A07 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje desenvolve software, numa empresa de software, no Brasil. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A30 - 2021": {
+   "cod": "A30 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A37 - 2021": {
+   "cod": "A37 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha como analista ou técnico de TI, no setor financeiro. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor financeiro"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor financeiro",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A04 - 2021": {
+   "cod": "A04 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Não foi encontrado em fonte pública. Na escola, ganhou medalha de bronze na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "medalha de bronze na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "bronze",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A25 - 2021": {
+   "cod": "A25 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A06 - 2021": {
+   "cod": "A06 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, em outra área de TI, no Brasil. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "outra área de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "outra área de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A20 - 2021": {
+   "cod": "A20 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A28 - 2021": {
+   "cod": "A28 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, numa empresa de software, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A22 - 2021": {
+   "cod": "A22 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A18 - 2021": {
+   "cod": "A18 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A26 - 2021": {
+   "cod": "A26 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A32 - 2021": {
+   "cod": "A32 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A35 - 2021": {
+   "cod": "A35 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. O trabalho atual não foi identificado, mas está no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A17 - 2021": {
+   "cod": "A17 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa. Na escola, ganhou menção honrosa na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "menção honrosa na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "honra",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A13 - 2021": {
+   "cod": "A13 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com dados ou inteligência artificial, em outra área de TI. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "outra área de TI"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "outra área de TI",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A39 - 2021": {
+   "cod": "A39 - 2021",
+   "turma": 2021,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2021/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  }
+ },
+ "quadro": {
+  "ingressantes": 44,
+  "formados": 6,
+  "evadidos": 17,
+  "vinculados": 21,
+  "brasil": 17,
+  "exterior": 1,
+  "semInfo": 26,
+  "saidas": [
+   [
+    "2021",
+    0,
+    6
+   ],
+   [
+    "2022",
+    0,
+    3
+   ],
+   [
+    "2023",
+    0,
+    2
+   ],
+   [
+    "2024",
+    0,
+    2
+   ],
+   [
+    "2025",
+    6,
+    4
+   ]
+  ],
+  "setores": [
+   [
+    "indústria de software",
+    5
+   ],
+   [
+    "outra área de TI",
+    4
+   ],
+   [
+    "setor financeiro",
+    1
+   ],
+   [
+    "fora de TI",
+    2
+   ],
+   [
+    "academia",
+    6
+   ],
+   [
+    "sem informação",
+    26
+   ]
+  ],
+  "cargos": [],
+  "depois": [
+   [
+    "atua em TI",
+    18
+   ],
+   [
+    "pós-graduação",
+    2
+   ],
+   [
+    "outra graduação",
+    1
+   ]
+  ]
+ }
+}

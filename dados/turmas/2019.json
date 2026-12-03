@@ -1,0 +1,3677 @@
+{
+ "fichas": {
+  "A18 - 2019": {
+   "cod": "A18 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2019/2. Hoje trabalha com dados ou inteligência artificial, numa empresa de software, no Brasil. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2019/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2019",
+    "depois": [
+     "outra graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A08 - 2019": {
+   "cod": "A08 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2023/1. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Faz mestrado. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2023/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A37 - 2019": {
+   "cod": "A37 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2023/1. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2023/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "medalha de bronze na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "bronze",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A48 - 2019": {
+   "cod": "A48 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2021/2. Hoje atua fora de TI, no Brasil. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2021/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "fora de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "fora de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2021",
+    "depois": [
+     "outra graduação"
+    ]
+   }
+  },
+  "A15 - 2019": {
+   "cod": "A15 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2019/1. Hoje trabalha na área da saúde, no Brasil. Achado parcial, com confiança baixa de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2019/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2019",
+    "depois": []
+   }
+  },
+  "A12 - 2019": {
+   "cod": "A12 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2019/1. Hoje trabalha com design ou imagem, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2019/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2019",
+    "depois": []
+   }
+  },
+  "A46 - 2019": {
+   "cod": "A46 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2019/1. Hoje trabalha na área da saúde, no Brasil. Fez outra graduação. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2019/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "fora de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "fora de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2019",
+    "depois": [
+     "outra graduação"
+    ]
+   }
+  },
+  "A41 - 2019": {
+   "cod": "A41 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2024/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2024/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2024",
+    "depois": []
+   }
+  },
+  "A40 - 2019": {
+   "cod": "A40 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2019/2. Hoje atua fora de TI, no Brasil. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2019/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "fora de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "fora de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2019",
+    "depois": [
+     "outra graduação"
+    ]
+   }
+  },
+  "A42 - 2019": {
+   "cod": "A42 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2019/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2019/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2019",
+    "depois": []
+   }
+  },
+  "A28 - 2019": {
+   "cod": "A28 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2020/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2020/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2020",
+    "depois": []
+   }
+  },
+  "A25 - 2019": {
+   "cod": "A25 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2023/1. Hoje trabalha com negócios ou finanças, no setor financeiro, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2023/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "setor financeiro"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor financeiro",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": []
+   }
+  },
+  "A04 - 2019": {
+   "cod": "A04 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025/1. O trabalho atual não foi identificado, mas está no Brasil. Fez outra graduação. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2025/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": [
+     "outra graduação"
+    ]
+   }
+  },
+  "A31 - 2019": {
+   "cod": "A31 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025/1. Depois disso, não foi encontrado em fonte pública. Na escola, ganhou medalha de bronze na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "medalha de bronze na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "bronze",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2025",
+    "depois": []
+   }
+  },
+  "A19 - 2019": {
+   "cod": "A19 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025. Depois disso, não foi encontrado em fonte pública. Na escola, ganhou medalha de bronze na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "medalha de bronze na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "bronze",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2025",
+    "depois": []
+   }
+  },
+  "A11 - 2019": {
+   "cod": "A11 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025/1. Hoje trabalha com arquitetura de software, numa empresa de software. Achado parcial, com confiança baixa de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "medalha de bronze na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "bronze",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2025",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A51 - 2019": {
+   "cod": "A51 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2025/1. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A16 - 2019": {
+   "cod": "A16 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2022/1. O trabalho atual não foi identificado, mas está no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2022/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2022",
+    "depois": []
+   }
+  },
+  "A02 - 2019": {
+   "cod": "A02 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2023/1. Hoje trabalha com TI. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2023/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2023",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A17 - 2019": {
+   "cod": "A17 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2023/1. Hoje atua fora de TI, no Brasil. Fez outra graduação. Achado parcial, com confiança média de que é a mesma pessoa. Na escola, ganhou menção honrosa na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2023/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "menção honrosa na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "fora de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "honra",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "fora de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": [
+     "outra graduação"
+    ]
+   }
+  },
+  "A22 - 2019": {
+   "cod": "A22 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2022/1. Hoje trabalha como analista ou técnico de TI, numa empresa de software, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2022/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2022",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A09 - 2019": {
+   "cod": "A09 - 2019",
+   "turma": 2019,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2022/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2022/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2022",
+    "depois": []
+   }
+  },
+  "A06 - 2019": {
+   "cod": "A06 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2023. Hoje desenvolve software, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2023/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A01 - 2019": {
+   "cod": "A01 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2023. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2023/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A36 - 2019": {
+   "cod": "A36 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2022. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2022/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2022",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A21 - 2019": {
+   "cod": "A21 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2023. Hoje trabalha com dados ou inteligência artificial, numa empresa de software, no Brasil. Fez mestrado. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2023/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A49 - 2019": {
+   "cod": "A49 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2024. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "2024/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2024",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A13 - 2019": {
+   "cod": "A13 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2024. Hoje trabalha como analista ou técnico de TI, no setor público, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2024/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2024",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A20 - 2019": {
+   "cod": "A20 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2024. Hoje dá aula, em outra área de TI, no Brasil. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2024/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "outra área de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "outra área de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2024",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A35 - 2019": {
+   "cod": "A35 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2023. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2023/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A29 - 2019": {
+   "cod": "A29 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2024. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Faz mestrado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2024/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2024",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A32 - 2019": {
+   "cod": "A32 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2025. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2025/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2025",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A45 - 2019": {
+   "cod": "A45 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2024. Hoje trabalha com gestão de produto, numa empresa de software. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2024/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2024",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A27 - 2019": {
+   "cod": "A27 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2023. Hoje faz pesquisa. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2023/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2023",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A10 - 2019": {
+   "cod": "A10 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2024. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2024/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q2: segundo quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2024",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A43 - 2019": {
+   "cod": "A43 - 2019",
+   "turma": 2019,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2023. Hoje desenvolve software, numa empresa de software, no Brasil. Fez mestrado. Trajetória localizada, com confiança alta de que é a mesma pessoa. Na escola, ganhou menção honrosa na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "2023/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "menção honrosa na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "honra",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2023",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A33 - 2019": {
+   "cod": "A33 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Novo Curso"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A38 - 2019": {
+   "cod": "A38 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/2 · Reopção de Curso"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A44 - 2019": {
+   "cod": "A44 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": []
+   }
+  },
+  "A26 - 2019": {
+   "cod": "A26 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A07 - 2019": {
+   "cod": "A07 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Tem trabalho acadêmico publicado. Achado parcial, com confiança alta de que é a mesma pessoa. Na escola, ganhou medalha de bronze na OBMEP."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "medalha de bronze na OBMEP"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "medalha": {
+    "cor": "bronze",
+    "olimpiada": "OBMEP"
+   },
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A05 - 2019": {
+   "cod": "A05 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A34 - 2019": {
+   "cod": "A34 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A50 - 2019": {
+   "cod": "A50 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A23 - 2019": {
+   "cod": "A23 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A03 - 2019": {
+   "cod": "A03 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje desenvolve software, numa empresa de software, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q3: terceiro quarto das notas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A30 - 2019": {
+   "cod": "A30 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje desenvolve software, numa empresa de software, no Brasil. Tem empresa própria ou é sócio de uma. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A14 - 2019": {
+   "cod": "A14 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje desenvolve software, numa empresa de software, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A24 - 2019": {
+   "cod": "A24 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, na academia, com pesquisa ou pós-graduação, no Brasil. Faz mestrado. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A39 - 2019": {
+   "cod": "A39 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, no Brasil. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q1: entre as notas mais altas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "sem informação"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A47 - 2019": {
+   "cod": "A47 - 2019",
+   "turma": 2019,
+   "desfecho": "ainda cursa",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Ainda está no curso. Hoje trabalha com TI, numa empresa de software, no Brasil. Tem empresa própria ou é sócio de uma. Na graduação, participou de laboratório ou projeto de pesquisa da Ufes. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2019/1 · Sisu"
+      ],
+      [
+       "Saída",
+       "ainda no curso"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "Q4: entre as notas mais baixas da turma"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  }
+ },
+ "quadro": {
+  "ingressantes": 51,
+  "formados": 14,
+  "evadidos": 22,
+  "vinculados": 15,
+  "brasil": 39,
+  "exterior": 0,
+  "semInfo": 12,
+  "saidas": [
+   [
+    "2019",
+    0,
+    6
+   ],
+   [
+    "2020",
+    0,
+    1
+   ],
+   [
+    "2021",
+    0,
+    1
+   ],
+   [
+    "2022",
+    1,
+    3
+   ],
+   [
+    "2023",
+    6,
+    5
+   ],
+   [
+    "2024",
+    6,
+    1
+   ],
+   [
+    "2025",
+    1,
+    5
+   ]
+  ],
+  "setores": [
+   [
+    "indústria de software",
+    13
+   ],
+   [
+    "outra área de TI",
+    1
+   ],
+   [
+    "setor financeiro",
+    1
+   ],
+   [
+    "setor público",
+    1
+   ],
+   [
+    "fora de TI",
+    4
+   ],
+   [
+    "academia",
+    5
+   ],
+   [
+    "sem informação",
+    26
+   ]
+  ],
+  "cargos": [],
+  "depois": [
+   [
+    "atua em TI",
+    35
+   ],
+   [
+    "pós-graduação",
+    5
+   ],
+   [
+    "outra graduação",
+    6
+   ]
+  ]
+ }
+}

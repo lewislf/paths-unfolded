@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang=pt-BR>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Paths Unfolded</title>
+<link rel=icon href="assets/logo.svg" type="image/svg+xml">
+<link rel=preconnect href=https://fonts.googleapis.com>
+<link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@700&family=Patrick+Hand&family=Cormorant+Garamond:wght@500&display=swap" rel=stylesheet>
+<link rel=stylesheet href=css/estilo.css>
+<canvas id=c></canvas>
+<canvas id=tela></canvas>
+<div id=vinheta></div>
+<div id=aviso></div>
+<div id=dica>Clique para olhar · WASD anda · Shift corre · V troca 1ª/3ª pessoa · P muda a pintura · roda afasta a câmera · E entra na sala (na porta) ou pega o documento · M música · H esconde</div>
+<div id=mira></div>
+<div id=pega></div>
+<div id=livro><button class=seta id=ant title="página anterior">‹</button><div class=folhas><div class=pag id=pe></div><div class=pag id=pd></div></div><button class=seta id=prox title="próxima página">›</button><button id=devolve>devolver à mesa (E)</button></div>
+<div id=carregando>Misturando a tinta</div>
+
+<script type=importmap>{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type=module src=js/main.js></script>
+</html>

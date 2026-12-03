@@ -1,0 +1,4214 @@
+{
+ "A32 - 2015": {
+  "cod": "A32 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q4: entre as notas mais baixas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-13",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2022",
+   "depois": []
+  }
+ },
+ "A29 - 2015": {
+  "cod": "A29 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no último ano de vínculo. Trabalhou em um laboratório da Ufes durante o curso e depois em uma consultoria multinacional de TI. Atua em TI como analista de testes de software, na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q3: terceiro quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "emprego"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "outra área de TI"
+     ],
+     [
+      "Cargo",
+      "outro"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "nenhuma identificada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "laboratório de pesquisa da universidade",
+      "03/2021 a 12/2021"
+     ],
+     [
+      "consultoria de TI multinacional",
+      "05/2022 a 05/2024"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "A18 - 2015",
+      "mesmo lugar de trabalho: laboratório de pesquisa da universidade"
+     ],
+     [
+      "A10 - 2015",
+      "mesmo lugar de trabalho: laboratório de pesquisa da universidade"
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "outra área de TI",
+   "cargo": "outro",
+   "pais": "no Brasil",
+   "saida": "2022",
+   "depois": [
+    "trabalhou durante o curso"
+   ]
+  }
+ },
+ "A34 - 2015": {
+  "cod": "A34 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2019/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-18",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2019",
+   "depois": []
+  }
+ },
+ "A36 - 2015": {
+  "cod": "A36 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu da Ufes e concluiu computação em uma instituição privada do ES. Atuação profissional não identificada."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q2: segundo quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2022",
+   "depois": []
+  }
+ },
+ "A04 - 2015": {
+  "cod": "A04 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso sem concluir, depois de trabalhar em software desde antes do ingresso. Atua em TI em uma empresa de software, no exterior (América do Norte)."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "emprego"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "indústria de software"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "Canadá"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "nenhuma identificada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "autônomo",
+      "06/2012 a 11/2015"
+     ],
+     [
+      "startup de mobilidade urbana",
+      "11/2015 a 02/2016"
+     ],
+     [
+      "fintech de pagamentos",
+      "02/2017 a 03/2018"
+     ],
+     [
+      "consultoria de software",
+      "02/2018 a 02/2019"
+     ],
+     [
+      "startup de mobilidade urbana",
+      "07/2022 a 02/2024"
+     ],
+     [
+      "empresa de software de manutenção",
+      "09/2024 a 10/2026"
+     ],
+     [
+      "startup de logística",
+      "10/2026 a 11/2026"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "pais_nome": "Canadá",
+  "cat": {
+   "setor": "indústria de software",
+   "cargo": "desenvolvimento",
+   "pais": "no exterior",
+   "saida": "2022",
+   "depois": [
+    "trabalhou durante o curso"
+   ]
+  }
+ },
+ "A15 - 2015": {
+  "cod": "A15 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no quarto ano. Atua em TI, com qualidade de software: publicou em simpósio nacional da área com afiliação a uma empresa do setor financeiro e abriu uma consultoria própria em 2025, na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2019/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q2: segundo quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "outra área de TI"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "palestra ou evento"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "fintech de pagamentos",
+      "11/2024 a 11/2024"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "outra área de TI",
+   "cargo": "sem informação",
+   "pais": "no Brasil",
+   "saida": "2019",
+   "depois": [
+    "na imprensa ou em palestra"
+   ]
+  }
+ },
+ "A20 - 2015": {
+  "cod": "A20 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Cursou até o quarto ano, sem concluir. Atua em TI como desenvolvedor front-end em uma empresa estrangeira de pagamentos, na Grande Vitória. Antes passou por empresas de pagamentos e de software."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q2: segundo quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "setor financeiro"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "nenhuma identificada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "fintech de meios de pagamento",
+      "02/2020 a 03/2021"
+     ],
+     [
+      "fintech de pagamentos",
+      "03/2021 a 08/2022"
+     ],
+     [
+      "agência de software",
+      "08/2022 a 05/2024"
+     ],
+     [
+      "estúdio de jogos (alocado por agência)",
+      "01/2024 a 05/2024"
+     ],
+     [
+      "fintech de pagamentos",
+      "05/2024 a 11/2026"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "A18 - 2015",
+      "commits no mesmo repositório"
+     ],
+     [
+      "A18 - 2015",
+      "mesmo lugar de trabalho: fintech de meios de pagamento"
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "setor financeiro",
+   "cargo": "desenvolvimento",
+   "pais": "no Brasil",
+   "saida": "2022",
+   "depois": []
+  }
+ },
+ "A11 - 2015": {
+  "cod": "A11 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-13",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2022",
+   "depois": []
+  }
+ },
+ "A28 - 2015": {
+  "cod": "A28 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q4: entre as notas mais baixas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-13",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2022",
+   "depois": []
+  }
+ },
+ "A30 - 2015": {
+  "cod": "A30 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Concluiu Ciência da Computação na Ufes. Participou de iniciação científica em laboratório de pesquisa. Trabalhou com IoT e visão computacional em startups e numa empresa do setor financeiro. Atua em TI como desenvolvedor de software em uma empresa de robótica, na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/2 · Transferência Facultativa"
+     ],
+     [
+      "Saída",
+      "2022/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "não se aplica (entrou sem vestibular)"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "emprego"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "mestrado"
+     ],
+     [
+      "Setor",
+      "indústria de software"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "imprensa"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "startup de visão computacional",
+      "06/2020 a 03/2023"
+     ],
+     [
+      "startup de robótica",
+      "03/2023 a 11/2026"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "indústria de software",
+   "cargo": "desenvolvimento",
+   "pais": "no Brasil",
+   "saida": "2022",
+   "depois": [
+    "trabalhou durante o curso",
+    "mestrado",
+    "na imprensa ou em palestra"
+   ]
+  }
+ },
+ "A27 - 2015": {
+  "cod": "A27 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Concluiu Ciência da Computação na Ufes. Trabalhou em um órgão público estadual durante o curso. Atua em TI como líder técnico em uma empresa de software, na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/2 · Transferência Facultativa"
+     ],
+     [
+      "Saída",
+      "2023/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "não se aplica (entrou sem vestibular)"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "emprego"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "indústria de software"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "nenhuma identificada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "órgão público estadual",
+      "07/2015 a 11/2020"
+     ],
+     [
+      "empresa de software",
+      "02/2024 a 11/2026"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "A38 - 2015",
+      "mesmo orientador de TCC"
+     ],
+     [
+      "A37 - 2015",
+      "mesmo orientador de TCC"
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "indústria de software",
+   "cargo": "desenvolvimento",
+   "pais": "no Brasil",
+   "saida": "2023",
+   "depois": [
+    "trabalhou durante o curso"
+   ]
+  }
+ },
+ "A01 - 2015": {
+  "cod": "A01 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2021/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-18",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2021",
+   "depois": []
+  }
+ },
+ "A18 - 2015": {
+  "cod": "A18 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Concluiu Ciência da Computação na Ufes. Trabalhou em startups e em um laboratório da Ufes durante o curso. Atua em TI como desenvolvedor full stack em uma empresa estrangeira de software, na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2023/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q4: entre as notas mais baixas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "emprego"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "indústria de software"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "nenhuma identificada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "plataforma de treino personalizado",
+      "02/2020 a 08/2020"
+     ],
+     [
+      "fintech de meios de pagamento",
+      "08/2020 a 05/2021"
+     ],
+     [
+      "laboratório de pesquisa da universidade",
+      "06/2021 a 08/2022"
+     ],
+     [
+      "startup de rede social",
+      "06/2023 a 06/2024"
+     ],
+     [
+      "empresa de software fiscal",
+      "08/2024 a 11/2026"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "A29 - 2015",
+      "mesmo lugar de trabalho: laboratório de pesquisa da universidade"
+     ],
+     [
+      "A20 - 2015",
+      "commits no mesmo repositório"
+     ],
+     [
+      "A20 - 2015",
+      "mesmo lugar de trabalho: fintech de meios de pagamento"
+     ],
+     [
+      "A10 - 2015",
+      "mesmo lugar de trabalho: laboratório de pesquisa da universidade"
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "indústria de software",
+   "cargo": "desenvolvimento",
+   "pais": "no Brasil",
+   "saida": "2023",
+   "depois": [
+    "trabalhou durante o curso"
+   ]
+  }
+ },
+ "A08 - 2015": {
+  "cod": "A08 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Concluiu Ciência da Computação na Ufes. Participou de laboratório de pesquisa durante o curso, fez mestrado na Ufes e cursa doutorado em universidade federal de outro estado, com publicações na área. Atua em TI como servidor público, com inteligência artificial, em um órgão do Judiciário estadual, na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2019/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q4: entre as notas mais baixas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "iniciação científica ou monitoria"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "doutorado"
+     ],
+     [
+      "Setor",
+      "setor público"
+     ],
+     [
+      "Cargo",
+      "dados"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "sim"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "palestra ou evento"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "laboratório de pesquisa da universidade",
+      "11/2016 a 12/2019"
+     ],
+     [
+      "empresa de engenharia",
+      "01/2020 a 06/2021"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "setor público",
+   "cargo": "dados",
+   "pais": "no Brasil",
+   "saida": "2019",
+   "depois": [
+    "IC ou monitoria no curso",
+    "doutorado",
+    "concurso público",
+    "na imprensa ou em palestra"
+   ]
+  }
+ },
+ "A10 - 2015": {
+  "cod": "A10 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Concluiu Ciência da Computação na Ufes. Trabalhou em consultoria de software, em um hospital de grande porte e em um laboratório da Ufes. Atua em TI em um banco público, na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2020/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "emprego"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "setor financeiro"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "sim"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "nenhuma identificada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "consultoria de software",
+      "03/2019 a 03/2020"
+     ],
+     [
+      "hospital privado",
+      "07/2021 a 05/2024"
+     ],
+     [
+      "laboratório de pesquisa da universidade",
+      "07/2021 a 03/2022"
+     ],
+     [
+      "banco público",
+      "06/2024 a 11/2026"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "A29 - 2015",
+      "mesmo lugar de trabalho: laboratório de pesquisa da universidade"
+     ],
+     [
+      "A18 - 2015",
+      "mesmo lugar de trabalho: laboratório de pesquisa da universidade"
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "setor financeiro",
+   "cargo": "desenvolvimento",
+   "pais": "no Brasil",
+   "saida": "2020",
+   "depois": [
+    "trabalhou durante o curso",
+    "concurso público"
+   ]
+  }
+ },
+ "A38 - 2015": {
+  "cod": "A38 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Concluiu Ciência da Computação na Ufes. Atua em TI como engenheiro de software. O perfil não informa a localização."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q2: segundo quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "indústria de software"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "nenhuma identificada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "indústria de software",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "A27 - 2015",
+      "mesmo orientador de TCC"
+     ],
+     [
+      "A37 - 2015",
+      "mesmo orientador de TCC"
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "indústria de software",
+   "cargo": "desenvolvimento",
+   "pais": "sem informação",
+   "saida": "2022",
+   "depois": []
+  }
+ },
+ "A37 - 2015": {
+  "cod": "A37 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Concluiu Ciência da Computação na Ufes. Fez estágio em órgão público e teve bolsa em laboratório durante o curso. Atua em TI como servidor público em uma instituição federal de ensino, na Grande Vitória, e fez especialização lato sensu."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2019/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q2: segundo quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "emprego"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "especialização"
+     ],
+     [
+      "Setor",
+      "setor público"
+     ],
+     [
+      "Cargo",
+      "outro"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "sim"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "nenhuma identificada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "setor público",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "A27 - 2015",
+      "mesmo orientador de TCC"
+     ],
+     [
+      "A38 - 2015",
+      "mesmo orientador de TCC"
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "setor público",
+   "cargo": "outro",
+   "pais": "no Brasil",
+   "saida": "2019",
+   "depois": [
+    "trabalhou durante o curso",
+    "especialização",
+    "concurso público"
+   ]
+  }
+ },
+ "A02 - 2015": {
+  "cod": "A02 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Concluiu Ciência da Computação na Ufes. Atua em TI como desenvolvedor back-end em uma instituição financeira, no exterior (Europa), mas outra fonte ainda o localiza no ES."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2019/1"
+     ],
+     [
+      "Escola de origem",
+      "escola pública federal"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "setor financeiro"
+     ],
+     [
+      "Cargo",
+      "outro"
+     ],
+     [
+      "País",
+      "Países Baixos"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "nenhuma identificada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "setor financeiro",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "pais_nome": "Países Baixos",
+  "cat": {
+   "setor": "setor financeiro",
+   "cargo": "outro",
+   "pais": "no exterior",
+   "saida": "2019",
+   "depois": []
+  }
+ },
+ "A03 - 2015": {
+  "cod": "A03 - 2015",
+  "desfecho": "formou",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Concluiu Ciência da Computação na Ufes, com artigo científico em coautoria com docentes do curso. Atuação atual não identificada."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2021/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q2: segundo quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2021",
+   "depois": []
+  }
+ },
+ "A05 - 2015": {
+  "cod": "A05 - 2015",
+  "desfecho": "ainda cursa",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "ainda no curso"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q3: terceiro quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-18",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "",
+   "depois": []
+  }
+ },
+ "A14 - 2015": {
+  "cod": "A14 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no primeiro ano. Graduou-se em outra área (ciências humanas) em instituição privada e cursa mestrado nessa área em universidade pública. Atua fora de TI, como docente de ensino superior em instituição privada, na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2015/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q3: terceiro quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "mestrado"
+     ],
+     [
+      "Setor",
+      "academia"
+     ],
+     [
+      "Cargo",
+      "pesquisa e docência"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "sim"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "academia",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "academia",
+   "cargo": "pesquisa e docência",
+   "pais": "no Brasil",
+   "saida": "2015",
+   "depois": [
+    "mestrado",
+    "mudou de área"
+   ]
+  }
+ },
+ "A13 - 2015": {
+  "cod": "A13 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no primeiro semestre. Trabalhou com design gráfico, concluiu computação em instituição privada do ES e hoje trabalha por conta própria com sistemas de agentes de IA, ao lado de um negócio próprio fora de TI, na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2015/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "outra área de TI"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "outra área de TI",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "outra área de TI",
+   "cargo": "sem informação",
+   "pais": "no Brasil",
+   "saida": "2015",
+   "depois": []
+  }
+ },
+ "A07 - 2015": {
+  "cod": "A07 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no terceiro ano. Trabalhava com software antes de sair e seguiu carreira sem nova graduação: desenvolvedor, líder de squad, tech lead numa plataforma nacional de logística e, desde 2024, engenheiro de software num banco digital. Mora na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "emprego"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "setor financeiro"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "setor financeiro",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "setor financeiro",
+   "cargo": "sem informação",
+   "pais": "no Brasil",
+   "saida": "2017",
+   "depois": [
+    "trabalhou durante o curso"
+   ]
+  }
+ },
+ "A24 - 2015": {
+  "cod": "A24 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Pelo perfil, cursou até 2019, o quinto ano, sem concluir (a saída registrada é de 2018). Depois concluiu um curso tecnológico de computação em instituição privada do ES e cursa especialização em DevOps. Trabalhou como desenvolvedor back-end e engenheiro de confiabilidade e hoje lidera a área de DevOps de uma empresa de tecnologia em outro estado (Sudeste)."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2018/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "emprego"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "especialização"
+     ],
+     [
+      "Setor",
+      "indústria de software"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "indústria de software",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "indústria de software",
+   "cargo": "sem informação",
+   "pais": "no Brasil",
+   "saida": "2018",
+   "depois": [
+    "trabalhou durante o curso",
+    "especialização"
+   ]
+  }
+ },
+ "A21 - 2015": {
+  "cod": "A21 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no primeiro ano e trocou de curso dentro da Ufes, para uma licenciatura em ciências humanas. Depois fez um curso de marketing digital. Atua fora de TI, em treinamento corporativo e design instrucional, numa empresa do setor financeiro, na Grande Vitória, onde entrou pelo atendimento."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2015/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q3: terceiro quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "setor financeiro"
+     ],
+     [
+      "Cargo",
+      "outro"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "sim"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "setor financeiro",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "setor financeiro",
+   "cargo": "outro",
+   "pais": "no Brasil",
+   "saida": "2015",
+   "depois": [
+    "mudou de área"
+   ]
+  }
+ },
+ "A33 - 2015": {
+  "cod": "A33 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no quarto ano e passou a cursar computação em uma instituição privada do ES. Atua em TI com automação de processos (RPA) em uma empresa de software, na Grande Vitória, desde 2020."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2018/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q2: segundo quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "indústria de software"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "indústria de software",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "indústria de software",
+   "cargo": "desenvolvimento",
+   "pais": "no Brasil",
+   "saida": "2018",
+   "depois": []
+  }
+ },
+ "A26 - 2015": {
+  "cod": "A26 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2018/2"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q2: segundo quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2018",
+   "depois": []
+  }
+ },
+ "A19 - 2015": {
+  "cod": "A19 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q2: segundo quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2017",
+   "depois": []
+  }
+ },
+ "A16 - 2015": {
+  "cod": "A16 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no segundo ano. Seguiu em computação em uma universidade federal de outro estado, com participação em maratona de programação. Atuação profissional não identificada."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q1: entre as notas mais altas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2017",
+   "depois": []
+  }
+ },
+ "A40 - 2015": {
+  "cod": "A40 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso logo no início, foi para computação em instituição privada do ES e concluiu em 2020. Atua em TI como programador numa empresa capixaba de software, depois de passar por estágio e por uma entidade do sistema S."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q4: entre as notas mais baixas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "indústria de software"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "indústria de software",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "indústria de software",
+   "cargo": "sem informação",
+   "pais": "no Brasil",
+   "saida": "2017",
+   "depois": []
+  }
+ },
+ "A35 - 2015": {
+  "cod": "A35 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q4: entre as notas mais baixas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2017",
+   "depois": []
+  }
+ },
+ "A09 - 2015": {
+  "cod": "A09 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q3: terceiro quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2017",
+   "depois": []
+  }
+ },
+ "A31 - 2015": {
+  "cod": "A31 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no segundo ano e concluiu um curso tecnológico de computação (jogos digitais) em instituição privada do ES. Trabalha com desenvolvimento desde 2017 e hoje atua remotamente, como engenheiro de software e líder de front-end, para empresas estrangeiras, morando na Grande Vitória."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q3: terceiro quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "indústria de software"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "indústria de software",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "indústria de software",
+   "cargo": "desenvolvimento",
+   "pais": "no Brasil",
+   "saida": "2017",
+   "depois": []
+  }
+ },
+ "A25 - 2015": {
+  "cod": "A25 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q4: entre as notas mais baixas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2017",
+   "depois": []
+  }
+ },
+ "A39 - 2015": {
+  "cod": "A39 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no segundo ano. Fez um curso de logística e depois um tecnológico de computação em instituição privada do ES e trabalhou como analista de nuvem júnior. Atuação atual não identificada. Na escola, ganhou menção honrosa na OBMEP."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q3: terceiro quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "menção honrosa na OBMEP"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "medalha": {
+   "cor": "honra",
+   "olimpiada": "OBMEP"
+  },
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "no Brasil",
+   "saida": "2017",
+   "depois": []
+  }
+ },
+ "A22 - 2015": {
+  "cod": "A22 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso no segundo ano. Fez o ensino médio no Ifes. Graduou-se em Medicina em instituição privada de outro estado e atua fora de TI, como médico em pronto atendimento, no interior do ES."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2017/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q3: terceiro quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "fora de TI"
+     ],
+     [
+      "Cargo",
+      "outro"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "sim"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "fora de TI",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "fora de TI",
+   "cargo": "outro",
+   "pais": "no Brasil",
+   "saida": "2017",
+   "depois": [
+    "mudou de área"
+   ]
+  }
+ },
+ "A23 - 2015": {
+  "cod": "A23 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/2 · Novo Curso"
+     ],
+     [
+      "Saída",
+      "2019/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "não se aplica (entrou sem vestibular)"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2019",
+   "depois": []
+  }
+ },
+ "A17 - 2015": {
+  "cod": "A17 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Saiu do curso e concluiu um curso tecnológico de computação em instituição privada do ES. Trabalhou quatro anos, remotamente, para uma empresa norte-americana de software e hoje desenvolve um produto próprio, morando no interior do ES. Na escola, ganhou menção honrosa na OBMEP."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q3: terceiro quarto das notas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "menção honrosa na OBMEP"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "outra área de TI"
+     ],
+     [
+      "Cargo",
+      "desenvolvimento"
+     ],
+     [
+      "País",
+      "Brasil"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "outra área de TI",
+      "atual, sem datas na fonte"
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "medalha": {
+   "cor": "honra",
+   "olimpiada": "OBMEP"
+  },
+  "cat": {
+   "setor": "outra área de TI",
+   "cargo": "desenvolvimento",
+   "pais": "no Brasil",
+   "saida": "2022",
+   "depois": []
+  }
+ },
+ "A12 - 2015": {
+  "cod": "A12 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública. Na escola, ganhou menção honrosa na OBMEP."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2022/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q4: entre as notas mais baixas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "menção honrosa na OBMEP"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "medalha": {
+   "cor": "honra",
+   "olimpiada": "OBMEP"
+  },
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2022",
+   "depois": []
+  }
+ },
+ "A06 - 2015": {
+  "cod": "A06 - 2015",
+  "desfecho": "saiu do curso",
+  "aberto": true,
+  "paginas": [
+   {
+    "titulo": "Quem é",
+    "texto": [
+     "Não foi encontrado em fonte pública."
+    ]
+   },
+   {
+    "titulo": "No curso",
+    "linhas": [
+     [
+      "Ingresso",
+      "2015/1 · Vestibular"
+     ],
+     [
+      "Saída",
+      "2019/1"
+     ],
+     [
+      "Escola de origem",
+      "não identificado"
+     ],
+     [
+      "Faixa de nota no ingresso",
+      "Q4: entre as notas mais baixas da turma"
+     ],
+     [
+      "Trabalhou durante o curso",
+      "não identificado"
+     ],
+     [
+      "Olimpíada na escola",
+      "nenhuma encontrada"
+     ]
+    ]
+   },
+   {
+    "titulo": "Depois",
+    "linhas": [
+     [
+      "Pós-graduação",
+      "não identificado"
+     ],
+     [
+      "Setor",
+      "não identificado"
+     ],
+     [
+      "Cargo",
+      "não identificado"
+     ],
+     [
+      "País",
+      "não identificado"
+     ],
+     [
+      "Concurso público",
+      "não identificado"
+     ],
+     [
+      "Mudou de área",
+      "não identificado"
+     ],
+     [
+      "Presença pública",
+      "não identificado"
+     ]
+    ]
+   },
+   {
+    "titulo": "Onde trabalhou",
+    "linhas": [
+     [
+      "nada encontrado em fonte pública",
+      ""
+     ]
+    ]
+   },
+   {
+    "titulo": "Na turma",
+    "linhas": [
+     [
+      "nenhuma ligação encontrada",
+      ""
+     ]
+    ]
+   }
+  ],
+  "verificado": "2026-11-27",
+  "cat": {
+   "setor": "sem informação",
+   "cargo": "sem informação",
+   "pais": "sem informação",
+   "saida": "2019",
+   "depois": []
+  }
+ }
+}

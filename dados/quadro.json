@@ -1,0 +1,137 @@
+{
+ "ingressantes": 40,
+ "formados": 10,
+ "evadidos": 29,
+ "vinculados": 1,
+ "brasil": 20,
+ "exterior": 2,
+ "semInfo": 18,
+ "saidas": [
+  [
+   "2015",
+   0,
+   3
+  ],
+  [
+   "2017",
+   0,
+   10
+  ],
+  [
+   "2018",
+   0,
+   3
+  ],
+  [
+   "2019",
+   3,
+   4
+  ],
+  [
+   "2020",
+   1,
+   0
+  ],
+  [
+   "2021",
+   2,
+   0
+  ],
+  [
+   "2022",
+   2,
+   9
+  ],
+  [
+   "2023",
+   2,
+   0
+  ]
+ ],
+ "setores": [
+  [
+   "indústria de software",
+   9
+  ],
+  [
+   "outra área de TI",
+   4
+  ],
+  [
+   "setor financeiro",
+   5
+  ],
+  [
+   "setor público",
+   2
+  ],
+  [
+   "fora de TI",
+   1
+  ],
+  [
+   "academia",
+   1
+  ],
+  [
+   "sem informação",
+   18
+  ]
+ ],
+ "cargos": [
+  [
+   "desenvolvimento",
+   10
+  ],
+  [
+   "outro",
+   5
+  ],
+  [
+   "dados",
+   1
+  ],
+  [
+   "pesquisa e docência",
+   1
+  ],
+  [
+   "sem informação",
+   23
+  ]
+ ],
+ "depois": [
+  [
+   "trabalhou durante o curso",
+   9
+  ],
+  [
+   "IC ou monitoria no curso",
+   1
+  ],
+  [
+   "especialização",
+   2
+  ],
+  [
+   "mestrado",
+   2
+  ],
+  [
+   "doutorado",
+   1
+  ],
+  [
+   "concurso público",
+   3
+  ],
+  [
+   "na imprensa ou em palestra",
+   3
+  ],
+  [
+   "mudou de área",
+   3
+  ]
+ ]
+}
