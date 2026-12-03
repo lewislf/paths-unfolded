@@ -2,7 +2,7 @@ import {somPorta} from './porta-som.js';
 import * as THREE from 'three';
 import {camera, canvas} from './cena.js';
 import {NIVEIS, uPinc} from './luz.js';
-import {ALT, LARG, PORTAS, portaSala, Z0} from './corredor.js';
+import {ALT, LARG, PORTAS, portaSala, rotulaDe, Z0} from './corredor.js';
 import {desenhaLousa, LOUSA, S, zp} from './sala.js';
 import {acende, DOCS, heroi, membros, montaTurma} from './gente.js';
 import {carregaTurma, T, TURMA} from './dados.js';
@@ -73,12 +73,12 @@ async function entra(p){
   const tela=document.createElement('div');tela.id='entrando';tela.textContent=`Misturando a tinta da turma de ${p.ano}`;document.body.append(tela);
   try{
     if(T.ano!==p.ano){await carregaTurma(p.ano);await quadro();montaTurma()}
-    portaSala.aberta=1;Object.assign(st,{x:S.x0+1.1,z:zp,yaw:Math.PI/2,dentro:true,volta:{x:p.lado*(LARG/2-.9),z:p.z,yaw:-p.lado*Math.PI/2}});
+    rotulaDe(p.ano);portaSala.aberta=1;Object.assign(st,{x:S.x0+1.1,z:zp,yaw:Math.PI/2,dentro:true,volta:{x:p.lado*(LARG/2-.9),z:p.z,yaw:-p.lado*Math.PI/2}});
   }catch(e){console.error(e);avisa(`Não consegui abrir a turma de ${p.ano}`)}
   finally{tela.style.opacity=0;setTimeout(()=>tela.remove(),500);entrando=false}
 }
 function sai(){if(!st.dentro||st.x>LARG/2-.35)return;   // passou da porta para o corredor
-  somPorta();Object.assign(st,{x:st.volta.x,z:st.volta.z,yaw:st.volta.yaw,dentro:false});}
+  rotulaDe(null);somPorta();Object.assign(st,{x:st.volta.x,z:st.volta.z,yaw:st.volta.yaw,dentro:false});}
 
 /* câmera em terceira pessoa: recua até onde a parede deixa */
 function posCamera(){

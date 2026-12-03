@@ -47,7 +47,7 @@ for(const p of PORTAS){
   add(pintar([caixa(.08,.05,.05,-p.lado*.05,1.05,.98)],{pal:[.95,.8,.6],dens:3000,tam:[.02,.04],base:true}),piv); // maçaneta
   const placa=new THREE.Mesh(new THREE.PlaneGeometry(.56,.28),new THREE.MeshBasicMaterial({map:placaTexto(String(p.ano))}));
   placa.position.set(x-p.lado*.015,2.62,p.z);placa.rotation.y=ry;scene.add(placa);
-  p.piv=piv;p.aberta=0;
+  p.piv=piv;p.aberta=0;p.placa=placa;p.tex={[p.ano]:placa.material.map};
   if(p.ano==TURMA)Object.assign(portaSala,p);
 }
 // placa do curso perto de onde se nasce
@@ -65,4 +65,15 @@ for(const p of PORTAS){
  const m=new THREE.Mesh(new THREE.PlaneGeometry(2.8,1.05),new THREE.MeshBasicMaterial({map:t}));
  m.position.set(0,1.75,-Z0-.03);m.rotation.y=Math.PI;scene.add(m);}
 
-export {ALT, LARG, PORTAS, portaSala, Z0};
+/* Há uma sala só, presa na porta de 2015. Dentro da sala de outra turma, as placas que se veem pela porta
+   são trocadas para as que essa turma teria em volta no corredor de verdade (de frente, a do mesmo par).
+   A sala fica sempre à direita: se a porta real fica à esquerda, o corredor visto de dentro sai espelhado em z. */
+function rotulaDe(ano){
+  const ip=ANOS.indexOf(ano??TURMA), is=ANOS.indexOf(TURMA), real=PORTAS[ip], esp=real.lado==portaSala.lado?1:-1;
+  for(const [k,p] of PORTAS.entries()){
+    const dp=(Math.floor(k/2)-Math.floor(is/2))*esp, lado=p.lado==portaSala.lado?real.lado:-real.lado;
+    const v=ano==null?p:PORTAS.find(q=>q.lado==lado&&q.z==real.z+dp*15), txt=v?String(v.ano):'';
+    p.placa.material.map=p.tex[txt]??=placaTexto(txt);
+  }
+}
+export {ALT, LARG, PORTAS, portaSala, rotulaDe, Z0};
