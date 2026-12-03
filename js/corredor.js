@@ -65,6 +65,19 @@ for(const p of PORTAS){
  const m=new THREE.Mesh(new THREE.PlaneGeometry(2.8,1.05),new THREE.MeshBasicMaterial({map:t}));
  m.position.set(0,1.75,-Z0-.03);m.rotation.y=Math.PI;scene.add(m);}
 
+// placa de créditos, embaixo do quadro do fim do corredor
+{const cv=document.createElement('canvas');cv.width=1024;cv.height=360;const g=cv.getContext('2d');
+ g.fillStyle='#d9bd7a';g.fillRect(0,0,1024,360);g.strokeStyle='#6b5124';g.lineWidth=10;g.strokeRect(14,14,996,332);
+ g.textAlign='center';g.textBaseline='middle';
+ const grava=(txt,y,fonte)=>{g.font=fonte;g.fillStyle='#f7ebc6';g.fillText(txt,513,y+2);g.fillStyle='#1c140a';g.fillText(txt,512,y)};   // luz embaixo: parece gravado no metal
+ grava('Caminhos Revelados',80,'600 76px "Cormorant Garamond"');
+ grava('Luiz Fernando Souza · @lewislf',168,'500 54px "Cormorant Garamond"');
+ grava('Felipe Pedrini · @felipepedrini',234,'500 54px "Cormorant Garamond"');
+ grava('Ciência da Computação · Ufes',302,'italic 500 46px "Cormorant Garamond"');
+ const t=new THREE.CanvasTexture(cv);t.colorSpace=THREE.NoColorSpace;t.anisotropy=8;
+ const m=new THREE.Mesh(new THREE.PlaneGeometry(1.6,.56),new THREE.MeshBasicMaterial({map:t}));
+ m.position.set(0,.8,-Z0-.03);m.rotation.y=Math.PI;scene.add(m);}
+
 /* Há uma sala só, presa na porta de 2015. Dentro da sala de outra turma, as placas que se veem pela porta
    são trocadas para as que essa turma teria em volta no corredor de verdade (de frente, a do mesmo par).
    A sala fica sempre à direita: se a porta real fica à esquerda, o corredor visto de dentro sai espelhado em z. */

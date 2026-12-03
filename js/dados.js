@@ -24,4 +24,4 @@ const n5=v=>v<0?'<5':String(v), t5=v=>v<0?4.5:v;   // célula de 1 a 4 chega com
 export {ANOS, TURMA, PREVIA, T, carregaTurma, n5, t5};
 
 // as letras da lousa e das placas são desenhadas em canvas: as fontes precisam estar carregadas antes
-await document.fonts.load('700 40px "Cabin Sketch"'); await document.fonts.load('40px "Patrick Hand"');
+await document.fonts.load('700 40px "Cabin Sketch"'); await document.fonts.load('40px "Patrick Hand"'); await document.fonts.load('500 40px "Cormorant Garamond"');

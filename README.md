@@ -1,4 +1,4 @@
-# Paths Unfolded
+# Caminhos Revelados
 
 Corredor 3D das turmas de Ciência da Computação da Ufes (2006 a 2013, 2015 e 2019 a 2021): cada porta é uma turma. Com E na porta, a sala é pintada com aquela turma, cada aluno numa carteira, com a ficha do que aconteceu depois do curso, e o quadro com os números da turma. A de 2015 é a estudada a fundo; as outras têm ficha resumida (desfecho, faixa de nota, TI, setor, país, pós). A versão pública não traz nome de pessoa nem de empresa.
 
