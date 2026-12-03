@@ -68,6 +68,28 @@ for(const p of PORTAS){
  const m=new THREE.Mesh(new THREE.PlaneGeometry(3.6,2.11),new THREE.MeshBasicMaterial({map:t}));
  m.position.set(0,1.62,-Z0-.03);m.rotation.y=Math.PI;scene.add(m);}
 
+// retrato de professor na parede esquerda, entre duas portas, logo à frente de onde se nasce
+{const W=600,H=820,cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d');
+ g.fillStyle='#3b2412';g.fillRect(0,0,W,H);g.fillStyle='#7a5228';g.fillRect(22,22,W-44,H-44);g.fillStyle='#2a1a0d';g.fillRect(44,44,W-88,H-210);   // moldura e tela
+ const fundo=g.createRadialGradient(W/2,300,40,W/2,330,380);fundo.addColorStop(0,'#8c7a5a');fundo.addColorStop(1,'#3a2f22');g.fillStyle=fundo;g.fillRect(54,54,W-108,H-230);
+ g.fillStyle='#24252b';g.beginPath();g.moveTo(110,H-176);g.bezierCurveTo(130,470,210,450,W/2,445);g.bezierCurveTo(390,450,470,470,W-110,H-176);g.fill();   // ombros, paletó escuro
+ g.fillStyle='#e8e2d2';g.beginPath();g.moveTo(W/2-38,452);g.lineTo(W/2,540);g.lineTo(W/2+38,452);g.fill();   // camisa
+ g.fillStyle='#c9a27e';g.fillRect(W/2-32,380,64,80);g.beginPath();g.ellipse(W/2,300,92,116,0,0,Math.PI*2);g.fill();   // pescoço e rosto, sem traços: é um retrato genérico
+ g.fillStyle='#5a5148';g.beginPath();g.ellipse(W/2,232,96,62,0,Math.PI,0);g.fill();   // cabelo
+ const px=96,pw=W-2*px;g.fillStyle='#b8955a';g.fillRect(px,H-152,pw,116);g.strokeStyle='#6b5124';g.lineWidth=5;g.strokeRect(px,H-152,pw,116);   // plaquinha de latão
+ g.textAlign='center';g.textBaseline='middle';g.fillStyle='#1c140a';
+ const cabe=(txt,f0,peso)=>{let f=f0;do g.font=`${peso} ${f}px "Cormorant Garamond"`;while(g.measureText(txt).width>pw-50&&--f>12)};   // encolhe até caber na plaquinha, com folga
+ cabe('Prof. Dr. Saulo Bortolon',44,600);g.fillText('Prof. Dr. Saulo Bortolon',W/2,H-114);
+ cabe('na Ufes desde 1989',34,'italic 500');g.fillText('na Ufes desde 1989',W/2,H-70);
+ const t=new THREE.CanvasTexture(cv);t.colorSpace=THREE.NoColorSpace;t.anisotropy=8;
+ // foto de verdade só na cópia local: assets/local/ fica fora do git, então no site público continua o retrato genérico
+ const foto=new Image();foto.onload=()=>{const x=54,y=54,w=W-108,h=H-230,k=Math.max(w/foto.width,h/foto.height);
+   g.save();g.beginPath();g.rect(x,y,w,h);g.clip();g.drawImage(foto,x+w/2-foto.width*k/2,y+h/2-foto.height*k/2,foto.width*k,foto.height*k);g.restore();t.needsUpdate=true};
+ foto.src='assets/local/saulo.jpg';
+ const pares=[...new Set(PORTAS.map(p=>p.z))],meio=pares.slice(1).map((z,i)=>(z+pares[i])/2),zq=meio.reduce((a,b)=>Math.abs(b+6)<Math.abs(a+6)?b:a);
+ const m=new THREE.Mesh(new THREE.PlaneGeometry(.9,1.23),new THREE.MeshBasicMaterial({map:t}));
+ m.position.set(-LARG/2+.03,1.65,zq);m.rotation.y=Math.PI/2;scene.add(m);}
+
 /* Há uma sala só, presa na porta de 2015. Dentro da sala de outra turma, as placas que se veem pela porta
    são trocadas para as que essa turma teria em volta no corredor de verdade (de frente, a do mesmo par).
    A sala fica sempre à direita: se a porta real fica à esquerda, o corredor visto de dentro sai espelhado em z. */
