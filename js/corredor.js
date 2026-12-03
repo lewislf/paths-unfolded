@@ -60,7 +60,6 @@ for(const p of PORTAS){
  g.fillStyle='#1f2a22';g.fillRect(0,0,W,H);g.strokeStyle='#8a6a3a';g.lineWidth=26;g.strokeRect(13,13,W-26,H-26);
  g.fillStyle='#f1ede2';g.textAlign='center';g.textBaseline='middle';
  g.font='700 104px "Cabin Sketch"';g.fillText('A próxima porta',W/2,150);g.fillText('pode ser a da sua turma.',W/2,275);
- g.font='58px "Patrick Hand"';g.fillStyle='#cfc8b4';g.fillText('Ciência da Computação · Ufes · 20__',W/2,395);
  g.strokeStyle='rgba(241,237,226,.35)';g.lineWidth=3;g.beginPath();g.moveTo(W/2-330,480);g.lineTo(W/2+330,480);g.stroke();   // risco de giz separando os créditos
  g.font='700 68px "Cabin Sketch"';g.fillStyle='#f1ede2';g.fillText('Caminhos Revelados',W/2,570);
  g.font='56px "Patrick Hand"';g.fillStyle='#cfc8b4';
