@@ -55,28 +55,19 @@ for(const p of PORTAS){
  const m=new THREE.Mesh(new THREE.PlaneGeometry(2.6,.32),new THREE.MeshBasicMaterial({map:t}));m.position.set(0,2.78,-1.2);scene.add(m);
  const m2=m.clone();m2.position.z=1.2;m2.rotation.y=Math.PI;scene.add(m2);}
 
-// no fim do corredor, depois da última turma: um quadro para quem ainda vai entrar
-{const cv=document.createElement('canvas');cv.width=1024;cv.height=384;const g=cv.getContext('2d');
- g.fillStyle='#1f2a22';g.fillRect(0,0,1024,384);g.strokeStyle='#8a6a3a';g.lineWidth=18;g.strokeRect(9,9,1006,366);
+// no fim do corredor, depois da última turma: um quadro para quem ainda vai entrar, com os créditos embaixo
+{const W=1536,H=864,cv=document.createElement('canvas');cv.width=W;cv.height=H;const g=cv.getContext('2d');
+ g.fillStyle='#1f2a22';g.fillRect(0,0,W,H);g.strokeStyle='#8a6a3a';g.lineWidth=26;g.strokeRect(13,13,W-26,H-26);
  g.fillStyle='#f1ede2';g.textAlign='center';g.textBaseline='middle';
- g.font='700 64px "Cabin Sketch"';g.fillText('A próxima porta',512,120);g.fillText('pode ser a da sua turma.',512,200);
- g.font='38px "Patrick Hand"';g.fillStyle='#cfc8b4';g.fillText('Ciência da Computação · Ufes · 20__',512,295);
- const t=new THREE.CanvasTexture(cv);t.colorSpace=THREE.NoColorSpace;
- const m=new THREE.Mesh(new THREE.PlaneGeometry(2.8,1.05),new THREE.MeshBasicMaterial({map:t}));
- m.position.set(0,1.75,-Z0-.03);m.rotation.y=Math.PI;scene.add(m);}
-
-// placa de créditos, embaixo do quadro do fim do corredor
-{const cv=document.createElement('canvas');cv.width=1024;cv.height=360;const g=cv.getContext('2d');
- g.fillStyle='#d9bd7a';g.fillRect(0,0,1024,360);g.strokeStyle='#6b5124';g.lineWidth=10;g.strokeRect(14,14,996,332);
- g.textAlign='center';g.textBaseline='middle';
- const grava=(txt,y,fonte)=>{g.font=fonte;g.fillStyle='#f7ebc6';g.fillText(txt,513,y+2);g.fillStyle='#1c140a';g.fillText(txt,512,y)};   // luz embaixo: parece gravado no metal
- grava('Caminhos Revelados',80,'600 76px "Cormorant Garamond"');
- grava('Luiz Fernando Souza · @lewislf',168,'500 54px "Cormorant Garamond"');
- grava('Felipe Pedrini · @felipepedrini',234,'500 54px "Cormorant Garamond"');
- grava('Ciência da Computação · Ufes',302,'italic 500 46px "Cormorant Garamond"');
+ g.font='700 104px "Cabin Sketch"';g.fillText('A próxima porta',W/2,150);g.fillText('pode ser a da sua turma.',W/2,275);
+ g.font='58px "Patrick Hand"';g.fillStyle='#cfc8b4';g.fillText('Ciência da Computação · Ufes · 20__',W/2,395);
+ g.strokeStyle='rgba(241,237,226,.35)';g.lineWidth=3;g.beginPath();g.moveTo(W/2-330,480);g.lineTo(W/2+330,480);g.stroke();   // risco de giz separando os créditos
+ g.font='700 68px "Cabin Sketch"';g.fillStyle='#f1ede2';g.fillText('Caminhos Revelados',W/2,570);
+ g.font='56px "Patrick Hand"';g.fillStyle='#cfc8b4';
+ g.fillText('Luiz Coutinho · @lewislf',W/2,670);g.fillText('Felipe Pedrini · @felipepedrini',W/2,745);
  const t=new THREE.CanvasTexture(cv);t.colorSpace=THREE.NoColorSpace;t.anisotropy=8;
- const m=new THREE.Mesh(new THREE.PlaneGeometry(1.6,.56),new THREE.MeshBasicMaterial({map:t}));
- m.position.set(0,.8,-Z0-.03);m.rotation.y=Math.PI;scene.add(m);}
+ const m=new THREE.Mesh(new THREE.PlaneGeometry(3.6,2.025),new THREE.MeshBasicMaterial({map:t}));
+ m.position.set(0,1.6,-Z0-.03);m.rotation.y=Math.PI;scene.add(m);}
 
 /* Há uma sala só, presa na porta de 2015. Dentro da sala de outra turma, as placas que se veem pela porta
    são trocadas para as que essa turma teria em volta no corredor de verdade (de frente, a do mesmo par).
