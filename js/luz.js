@@ -3,7 +3,7 @@ import {BRUSH} from './pincel.js';
 
 /* ---------- luz: lâmpadas do teto, lidas por toda pincelada ---------- */
 const LAMPADAS=[];               // vec4: posição + intensidade
-const MAXL=84;   // corredor, sala e professor usam 25; a maior turma (55 alunos) leva o resto
+const MAXL=104;  // corredor (até 26), sala (9) e professor (1) usam até 36; a maior turma (60 alunos) leva o resto
 const uLamps={value:Array.from({length:MAXL},()=>new THREE.Vector4(0,-99,0,0))};
 const uLampC={value:Array.from({length:MAXL},()=>new THREE.Vector4(1,1,1,.22))};   // cor da luz + quanto ela cai com a distância
 const CORES=[];   // índice da lâmpada -> Vector4
