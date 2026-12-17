@@ -1,0 +1,3082 @@
+{
+ "fichas": {
+  "A21 - 2006": {
+   "cod": "A21 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2007/2. Hoje desenvolve software, num negócio próprio, no Brasil. Tem empresa própria ou é sócio de uma. Fez mestrado. Fez outra graduação. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2007/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "negócio próprio"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2016",
+       "Fez mestrado"
+      ],
+      [
+       "2022",
+       "Abriu empresa própria"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "negócio próprio",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2007",
+    "depois": [
+     "pós-graduação",
+     "outra graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A23 - 2006": {
+   "cod": "A23 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2010/V. Hoje atua fora de TI, na academia, com pesquisa ou pós-graduação, no Brasil. Fez doutorado. Fez outra graduação. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/V"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "sem data",
+       "Fez outra graduação"
+      ],
+      [
+       "2021",
+       "Fez doutorado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2010",
+    "depois": [
+     "pós-graduação",
+     "outra graduação"
+    ]
+   }
+  },
+  "A27 - 2006": {
+   "cod": "A27 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2007/2. Hoje dá aula, no exterior. Fez doutorado. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2007/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Estados Unidos"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2011",
+       "Fez outra graduação"
+      ],
+      [
+       "2016",
+       "Fez mestrado"
+      ],
+      [
+       "2021",
+       "Fez doutorado"
+      ]
+     ]
+    }
+   ],
+   "pais_nome": "Estados Unidos",
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no exterior",
+    "saida": "2007",
+    "depois": [
+     "pós-graduação",
+     "outra graduação"
+    ]
+   }
+  },
+  "A05 - 2006": {
+   "cod": "A05 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2006/2. Hoje trabalha com design ou imagem, num negócio próprio, no Brasil. Tem empresa própria ou é sócio de uma. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2006/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "negócio próprio"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "negócio próprio",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2006",
+    "depois": [
+     "outra graduação"
+    ]
+   }
+  },
+  "A10 - 2006": {
+   "cod": "A10 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2007/2. Hoje atua fora de TI, no setor público, no Brasil. Fez mestrado. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2007/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2007",
+    "depois": [
+     "pós-graduação",
+     "outra graduação"
+    ]
+   }
+  },
+  "A15 - 2006": {
+   "cod": "A15 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2012/1. Hoje trabalha na área da saúde, no Brasil. Tem empresa própria ou é sócio de uma. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2012/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "fora de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2021",
+       "Fez outra graduação"
+      ],
+      [
+       "2024",
+       "Abriu empresa própria"
+      ],
+      [
+       "hoje",
+       "Trabalha na área da saúde"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "fora de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2012",
+    "depois": [
+     "outra graduação"
+    ]
+   }
+  },
+  "A11 - 2006": {
+   "cod": "A11 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2008/2. Hoje atua fora de TI, na academia, com pesquisa ou pós-graduação, no Brasil. Fez doutorado. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2008/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "sem data",
+       "Fez outra graduação"
+      ],
+      [
+       "2017",
+       "Fez mestrado"
+      ],
+      [
+       "2022",
+       "Fez doutorado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2008",
+    "depois": [
+     "pós-graduação",
+     "outra graduação"
+    ]
+   }
+  },
+  "A03 - 2006": {
+   "cod": "A03 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2010/V. Hoje trabalha com infraestrutura, redes ou operação de TI, no Brasil. Fez doutorado. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/V"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "sem data",
+       "Fez especialização ou MBA"
+      ],
+      [
+       "hoje",
+       "Fez doutorado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2010",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A38 - 2006": {
+   "cod": "A38 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2010/1. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2010",
+    "depois": []
+   }
+  },
+  "A35 - 2006": {
+   "cod": "A35 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2014/1. Hoje desenvolve software, numa empresa de software, no exterior. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2014/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Países Baixos"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "pais_nome": "Países Baixos",
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no exterior",
+    "saida": "2014",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A37 - 2006": {
+   "cod": "A37 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2010/1. Hoje atua fora de TI, num negócio próprio, no Brasil. Tem empresa própria ou é sócio de uma. Fez especialização ou MBA. Fez outra graduação. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "negócio próprio"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2015",
+       "Abriu empresa própria"
+      ],
+      [
+       "2017",
+       "Fez outra graduação"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "negócio próprio",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2010",
+    "depois": [
+     "pós-graduação",
+     "outra graduação"
+    ]
+   }
+  },
+  "A28 - 2006": {
+   "cod": "A28 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2010/1. Hoje atua fora de TI, na academia, com pesquisa ou pós-graduação, no Brasil. Fez mestrado. Fez outra graduação. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2010",
+    "depois": [
+     "pós-graduação",
+     "outra graduação"
+    ]
+   }
+  },
+  "A36 - 2006": {
+   "cod": "A36 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2010/1. Hoje trabalha com negócios ou finanças, no Brasil. Fez outra graduação. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "fora de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "sim"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "fora de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2010",
+    "depois": [
+     "outra graduação"
+    ]
+   }
+  },
+  "A08 - 2006": {
+   "cod": "A08 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2009/2. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2009/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2009",
+    "depois": []
+   }
+  },
+  "A24 - 2006": {
+   "cod": "A24 - 2006",
+   "turma": 2006,
+   "desfecho": "saiu do curso",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Saiu do curso em 2015/2. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2015/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2015",
+    "depois": []
+   }
+  },
+  "A18 - 2006": {
+   "cod": "A18 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2010. Hoje trabalha com hardware, sistemas embarcados ou automação, no setor público, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2008",
+       "Trabalha com hardware, sistemas embarcados ou automação"
+      ],
+      [
+       "2011",
+       "Passou em concurso público"
+      ],
+      [
+       "2015",
+       "Trabalha com hardware, sistemas embarcados ou automação"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2010",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A09 - 2006": {
+   "cod": "A09 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2010. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2010",
+    "depois": []
+   }
+  },
+  "A17 - 2006": {
+   "cod": "A17 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2011. Hoje trabalha com hardware, sistemas embarcados ou automação, no setor público, no Brasil. Fez especialização ou MBA. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2011/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "sem data",
+       "Trabalha com hardware, sistemas embarcados ou automação"
+      ],
+      [
+       "sem data",
+       "Passou em concurso público"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2011",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A12 - 2006": {
+   "cod": "A12 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2010. Hoje trabalha com TI, no setor público, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2010",
+       "Fez outra graduação"
+      ],
+      [
+       "sem data",
+       "Passou em concurso público"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2010",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A30 - 2006": {
+   "cod": "A30 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2014. Hoje atua fora de TI, num negócio próprio, no Brasil. Tem empresa própria ou é sócio de uma. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2014/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "negócio próprio"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "negócio próprio",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2014",
+    "depois": []
+   }
+  },
+  "A07 - 2006": {
+   "cod": "A07 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2011. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2011/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2011",
+    "depois": []
+   }
+  },
+  "A29 - 2006": {
+   "cod": "A29 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2013. Hoje trabalha com infraestrutura, redes ou operação de TI, no setor público, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2013/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "sem data",
+       "Passou em concurso público"
+      ],
+      [
+       "hoje",
+       "Trabalha com infraestrutura, redes ou operação de TI"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2013",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A02 - 2006": {
+   "cod": "A02 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2012. Hoje trabalha com TI, no setor público, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2012/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2012",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A19 - 2006": {
+   "cod": "A19 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2011. Hoje desenvolve software, no setor público, no Brasil. Trajetória localizada, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2011/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2011",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A40 - 2006": {
+   "cod": "A40 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2011. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2011/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2011",
+    "depois": []
+   }
+  },
+  "A39 - 2006": {
+   "cod": "A39 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2014. Hoje desenvolve software, num negócio próprio, no Brasil. Tem empresa própria ou é sócio de uma. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2014/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "negócio próprio"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "negócio próprio",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2014",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A34 - 2006": {
+   "cod": "A34 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2014. Hoje trabalha com infraestrutura, redes ou operação de TI, no setor público, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2014/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2014",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A31 - 2006": {
+   "cod": "A31 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2011. Hoje atua fora de TI, no setor público, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2011/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2011",
+    "depois": []
+   }
+  },
+  "A16 - 2006": {
+   "cod": "A16 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2013. Hoje trabalha com infraestrutura, redes ou operação de TI, no setor público, no Brasil. Achado parcial, com confiança média de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2013/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2013",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A13 - 2006": {
+   "cod": "A13 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2015. Hoje trabalha com hardware, sistemas embarcados ou automação, numa empresa de software, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2015/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "indústria de software"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "indústria de software",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2015",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A14 - 2006": {
+   "cod": "A14 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2014. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2014/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2014",
+    "depois": []
+   }
+  },
+  "A04 - 2006": {
+   "cod": "A04 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2014. Hoje trabalha com TI, num negócio próprio, no Brasil. Tem empresa própria ou é sócio de uma. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2014/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "negócio próprio"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "negócio próprio",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2014",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A33 - 2006": {
+   "cod": "A33 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2010. Hoje trabalha com hardware, sistemas embarcados ou automação, no setor público, no Brasil. Fez mestrado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2010",
+    "depois": [
+     "pós-graduação"
+    ]
+   }
+  },
+  "A25 - 2006": {
+   "cod": "A25 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2014. Hoje trabalha com infraestrutura, redes ou operação de TI, em outra área de TI, no Brasil. Achado parcial, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2014/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "outra área de TI"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "outra área de TI",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2014",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  },
+  "A22 - 2006": {
+   "cod": "A22 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2012. Depois disso, não foi encontrado em fonte pública."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2012/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "não identificado"
+      ],
+      [
+       "Setor",
+       "não identificado"
+      ],
+      [
+       "País",
+       "não identificado"
+      ],
+      [
+       "Pós-graduação",
+       "não identificado"
+      ],
+      [
+       "Outra graduação",
+       "não identificado"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "sem informação",
+    "cargo": "sem informação",
+    "pais": "sem informação",
+    "saida": "2012",
+    "depois": []
+   }
+  },
+  "A06 - 2006": {
+   "cod": "A06 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2014. Hoje trabalha com infraestrutura, redes ou operação de TI, no Brasil. Fez mestrado. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2014/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "academia"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "academia",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2014",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A32 - 2006": {
+   "cod": "A32 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2014. Hoje trabalha como analista ou técnico de TI, no setor público, no Brasil. Fez doutorado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2014/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Trajetória",
+     "linhas": [
+      [
+       "2014",
+       "Fez mestrado"
+      ],
+      [
+       "2017",
+       "Fez mestrado"
+      ],
+      [
+       "hoje",
+       "Trabalha como analista ou técnico de TI"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2014",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A01 - 2006": {
+   "cod": "A01 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2010. Hoje trabalha com infraestrutura, redes ou operação de TI, no setor público, no Brasil. Fez mestrado. Tem trabalho acadêmico publicado. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2010/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2010",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A26 - 2006": {
+   "cod": "A26 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2013. Hoje trabalha com hardware, sistemas embarcados ou automação, num negócio próprio, no Brasil. Tem empresa própria ou é sócio de uma. Fez especialização ou MBA. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2013/2"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "negócio próprio"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "sim"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "negócio próprio",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2013",
+    "depois": [
+     "pós-graduação",
+     "atua em TI"
+    ]
+   }
+  },
+  "A20 - 2006": {
+   "cod": "A20 - 2006",
+   "turma": 2006,
+   "desfecho": "formou",
+   "aberto": true,
+   "verificado": "12/2026",
+   "paginas": [
+    {
+     "titulo": "Quem é",
+     "texto": [
+      "Formou-se em 2011. Hoje dá aula, no setor público, no Brasil. Trajetória localizada, com confiança alta de que é a mesma pessoa."
+     ]
+    },
+    {
+     "titulo": "No curso",
+     "linhas": [
+      [
+       "Ingresso",
+       "2006/1 · Vestibular"
+      ],
+      [
+       "Saída",
+       "2011/1"
+      ],
+      [
+       "Faixa de nota no ingresso",
+       "sem lista pública com nota"
+      ],
+      [
+       "Olimpíada na escola",
+       "nenhuma encontrada"
+      ]
+     ]
+    },
+    {
+     "titulo": "Depois",
+     "linhas": [
+      [
+       "Atua em TI",
+       "sim"
+      ],
+      [
+       "Setor",
+       "setor público"
+      ],
+      [
+       "País",
+       "Brasil"
+      ],
+      [
+       "Pós-graduação",
+       "nenhuma encontrada"
+      ],
+      [
+       "Outra graduação",
+       "nenhuma encontrada"
+      ]
+     ]
+    }
+   ],
+   "cat": {
+    "setor": "setor público",
+    "cargo": "sem informação",
+    "pais": "no Brasil",
+    "saida": "2011",
+    "depois": [
+     "atua em TI"
+    ]
+   }
+  }
+ },
+ "quadro": {
+  "ingressantes": 40,
+  "formados": 25,
+  "evadidos": 15,
+  "vinculados": 0,
+  "brasil": 30,
+  "exterior": 2,
+  "semInfo": 8,
+  "saidas": [
+   [
+    "2006",
+    0,
+    1
+   ],
+   [
+    "2007",
+    0,
+    3
+   ],
+   [
+    "2008",
+    0,
+    1
+   ],
+   [
+    "2009",
+    0,
+    1
+   ],
+   [
+    "2010",
+    5,
+    6
+   ],
+   [
+    "2011",
+    6,
+    0
+   ],
+   [
+    "2012",
+    2,
+    1
+   ],
+   [
+    "2013",
+    3,
+    0
+   ],
+   [
+    "2014",
+    8,
+    1
+   ],
+   [
+    "2015",
+    1,
+    1
+   ]
+  ],
+  "setores": [
+   [
+    "indústria de software",
+    2
+   ],
+   [
+    "outra área de TI",
+    1
+   ],
+   [
+    "setor público",
+    14
+   ],
+   [
+    "negócio próprio",
+    7
+   ],
+   [
+    "fora de TI",
+    2
+   ],
+   [
+    "academia",
+    6
+   ],
+   [
+    "sem informação",
+    8
+   ]
+  ],
+  "cargos": [],
+  "depois": [
+   [
+    "atua em TI",
+    20
+   ],
+   [
+    "pós-graduação",
+    14
+   ],
+   [
+    "outra graduação",
+    10
+   ]
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import {n5, T, t5} from './dados.js';
+import {CURSO, n5, T, t5} from './dados.js';
 import {scene} from './cena.js';
 import {mulberry} from './pincel.js';
 import {LAMPADAS} from './luz.js';
@@ -51,7 +51,7 @@ function desenhaLousa(){
   const titulo=t=>{g.font='700 96px "Cabin Sketch"';g.fillText(t,90,160);g.lineWidth=4;g.beginPath();g.moveTo(90,190);g.lineTo(1100,185);g.stroke()};
   if(LOUSA.pag==0){
     g.font='700 108px "Cabin Sketch"';g.fillText(`Turma de ${T.ano}`,90,170);
-    g.font='54px "Patrick Hand"';g.fillText('Universidade Federal do Espírito Santo',96,250);g.fillText('Ciência da Computação',96,318);
+    g.font='54px "Patrick Hand"';g.fillText('Universidade Federal do Espírito Santo',96,250);g.fillText(CURSO.nome,96,318);
     g.lineWidth=4;g.beginPath();g.moveTo(90,350);g.lineTo(1050,345);g.stroke();
     // giz colorido nas mesmas cores das lâmpadas: verde formou, vermelho saiu, amarelo ainda cursa
     barrasGiz(g,[['ingressaram',QUADRO.ingressantes],['formados',QUADRO.formados,VERDE],['evadidos',QUADRO.evadidos,VERM],['ainda no curso',QUADRO.vinculados,AMAR]],96,440,120,{rot:334,px:Math.min(15,700/QUADRO.ingressantes)},'desf');

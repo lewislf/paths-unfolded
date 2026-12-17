@@ -1,7 +1,7 @@
 import * as SkeletonUtils from 'three/addons/utils/SkeletonUtils.js';
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
-import {T} from './dados.js';
+import {CURSO, T} from './dados.js';
 import {scene} from './cena.js';
 import {mulberry, rnd} from './pincel.js';
 import {CORES, LAMPADAS, MAXL, uLampC, uLamps, uniformsComuns} from './luz.js';
@@ -86,7 +86,8 @@ function capaDoc(f){
   g.fillStyle='#1d1d1b';g.textAlign='center';
   let fs=120;g.font=`700 ${fs}px "Cabin Sketch"`;while(g.measureText(f.cod).width>360){fs-=4;g.font=`700 ${fs}px "Cabin Sketch"`}g.fillText(f.cod,210,190);   // A05 - 2015 numa linha só
   if(f.nome){g.font='30px "Patrick Hand"';g.fillText(f.nome,210,232)}
-  g.font='34px "Patrick Hand"';g.fillText(`Turma de ${f.turma||T.ano}`,210,270);g.fillText('Ciência da Computação · UFES',210,312);
+  g.font='34px "Patrick Hand"';g.fillText(`Turma de ${f.turma||T.ano}`,210,270);
+  const sub=`${CURSO.nome} · UFES`;let sfs=34;g.font=`${sfs}px "Patrick Hand"`;while(g.measureText(sub).width>360){sfs-=2;g.font=`${sfs}px "Patrick Hand"`}g.fillText(sub,210,312);
   g.font='40px "Patrick Hand"';g.fillText(f.desfecho,210,400);
   if(!f.aberto){g.font='700 30px "Cabin Sketch"';g.save();g.translate(210,480);g.rotate(-.07);g.strokeRect(-150,-32,300,48);g.fillText('TARJADO',0,2);g.restore()}
   const t=new THREE.CanvasTexture(cv);t.colorSpace=THREE.NoColorSpace;t.anisotropy=8;return t;

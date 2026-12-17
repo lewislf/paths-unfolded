@@ -5,7 +5,7 @@ import {NIVEIS, uPinc} from './luz.js';
 import {ALT, LARG, PORTAS, portaSala, rotulaDe, Z0} from './corredor.js';
 import {desenhaLousa, LOUSA, S, zp} from './sala.js';
 import {acende, DOCS, heroi, membros, montaTurma} from './gente.js';
-import {carregaTurma, T, TURMA} from './dados.js';
+import {carregaTurma, CURSO, T, TURMA} from './dados.js';
 
 /* ---------- controles ---------- */
 const st={x:0,z:0,yaw:Math.PI,pitch:-.05,vel:0,primeira:false,dist:3.1,passo:0};
@@ -13,12 +13,13 @@ heroi.gr.position.set(0,0,0);
 // #x,z,yaw,pitch,1 põe o jogador num ponto (útil para tirar fotos)
 if(location.hash.length>1){const [x,z,y,p,f]=location.hash.slice(1).split(',').map(Number);Object.assign(st,{x,z,yaw:y,pitch:p,primeira:!!f});}
 const tecla={};
-addEventListener('keydown',e=>{tecla[e.code]=true;if(lendo)return;
+const menuEl=()=>document.getElementById('menu');
+addEventListener('keydown',e=>{if(!menuEl().hidden)return;tecla[e.code]=true;if(lendo)return;
   if(e.code=='KeyV')st.primeira=!st.primeira;
   if(e.code=='KeyP'){NIVEIS.push(NIVEIS.shift());uPinc.value.set(...NIVEIS[0])}
   if(e.code=='KeyH')dica.style.opacity=dica.style.opacity=='0'?'1':'0';});
 addEventListener('keyup',e=>tecla[e.code]=false);
-canvas.addEventListener('mousedown',e=>{if(e.button!==0)return;   // só o botão esquerdo
+canvas.addEventListener('mousedown',e=>{if(e.button!==0||!menuEl().hidden)return;   // só o botão esquerdo
   if(document.pointerLockElement!==canvas)canvas.requestPointerLock();else if(alvoZona)acende(alvoZona.ch);else if(alvoLousa)viraLousa(alvoLousa)});
 canvas.addEventListener('contextmenu',e=>e.preventDefault());
 addEventListener('mousemove',e=>{if(document.pointerLockElement!==canvas||lendo)return;
@@ -33,7 +34,7 @@ const mira=new THREE.Raycaster(),centro=new THREE.Vector2();let alvoLousa=0,alvo
 const esc=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
 const val=v=>typeof v=='object'?`<span class=tarja style="width:${v.tarja*.55}em"></span>`:esc(v);
 function paginas(f){
-  const capa=`<h1>${f.cod}</h1>`+(f.nome?`<div style="font-size:34px;margin:-6px 0 12px">${esc(f.nome)}</div>`:'')+`<div>Turma de ${f.turma||T.ano} · Ciência da Computação · UFES</div><div style="margin-top:26px;font-size:30px">${esc(f.desfecho)}</div>`+
+  const capa=`<h1>${f.cod}</h1>`+(f.nome?`<div style="font-size:34px;margin:-6px 0 12px">${esc(f.nome)}</div>`:'')+`<div>Turma de ${f.turma||T.ano} · ${esc(CURSO.nome)} · UFES</div><div style="margin-top:26px;font-size:30px">${esc(f.desfecho)}</div>`+
     `<div style="margin-top:14px;color:#77736b">conferido em ${esc(f.verificado)}</div>`+(f.aberto?'':'<div class=carimbo>sem autorização: conteúdo tarjado</div>');
   return [capa,...f.paginas.map(p=>`<h2>${esc(p.titulo)}</h2>`+(p.texto||[]).map(t=>`<p class=txt>${esc(t)}</p>`).join('')+(p.linhas||[]).map(([a,b])=>`<div class="lin${p.miudo?' miudo':''}"><span>${val(a)}</span><span>${val(b)}</span></div>`).join(''))];
 }
@@ -43,6 +44,7 @@ function mostraFolhas(){const ps=paginas(lendo.userData.ficha);folha=Math.max(0,
 function abreLivro(d){lendo=d;folha=0;d.visible=false;st.vel=0;document.exitPointerLock();livro.style.display='grid';pega.style.opacity=0;dica.style.visibility='hidden';mostraFolhas()}
 function fechaLivro(){lendo.visible=true;lendo=null;livro.style.display='none';dica.style.visibility='';canvas.requestPointerLock()?.catch?.(()=>{})}
 addEventListener('keydown',e=>{
+  if(!menuEl().hidden){if(e.code=='Escape')menuEl().hidden=true;return}
   if(lendo){
     if(e.code=='KeyE'||e.code=='Escape')fechaLivro();
     else if(e.code=='ArrowRight'||e.code=='KeyD'){folha++;mostraFolhas()}

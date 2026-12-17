@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import {ANOS, TURMA} from './dados.js';
+import {ANOS, CURSO, TURMA} from './dados.js';
 import {scene} from './cena.js';
 import {LAMPADAS} from './luz.js';
 import {add, AO_LONGO, caixa, pintar, plano, PRA_CIMA} from './pincelada.js';
@@ -51,7 +51,8 @@ for(const p of PORTAS){
   if(p.ano==TURMA)Object.assign(portaSala,p);
 }
 // placa do curso perto de onde se nasce
-{const t=placaTexto('UFES  ·  Ciência da Computação',1024,128,'#151515','#eee','500 70px "Cormorant Garamond"');
+{const fz=CURSO.nome.length>22?60:70;
+ const t=placaTexto(`UFES  ·  ${CURSO.nome}`,1024,128,'#151515','#eee',`500 ${fz}px "Cormorant Garamond"`);
  const m=new THREE.Mesh(new THREE.PlaneGeometry(2.6,.32),new THREE.MeshBasicMaterial({map:t}));m.position.set(0,2.78,-1.2);scene.add(m);
  const m2=m.clone();m2.position.z=1.2;m2.rotation.y=Math.PI;scene.add(m2);}
 

@@ -10,13 +10,61 @@
 <canvas id=c></canvas>
 <canvas id=tela></canvas>
 <div id=vinheta></div>
+<div id=menu role=dialog aria-modal=true aria-label="Escolher curso">
+  <div class=menu-box>
+    <div class=menu-sub>Observatório de Egressos · UFES</div>
+    <h1>Caminhos Revelados</h1>
+    <p class=menu-desc>Escolha um curso para caminhar pelo corredor de turmas e explorar as trajetórias anonimizadas.</p>
+    <div class=menu-cards>
+      <a class=menu-card href="?curso=ccomp" data-curso=ccomp>
+        <span class=card-sigla>CComp</span>
+        <h2>Ciência da Computação</h2>
+        <span class=card-meta>12 turmas · 2006–2021</span>
+      </a>
+      <a class=menu-card href="?curso=eng-comp" data-curso=eng-comp>
+        <span class=card-sigla>EngComp</span>
+        <h2>Engenharia de Computação</h2>
+        <span class=card-meta>17 turmas · 2005–2021</span>
+      </a>
+    </div>
+    <button id=menu-voltar type=button hidden>Voltar ao corredor</button>
+    <div class=menu-rodape>Versão pública sem nome de pessoa nem de empresa</div>
+  </div>
+</div>
+<button id=btn-curso type=button title="Trocar de curso" hidden>⇄ Cursos</button>
 <div id=aviso></div>
 <div id=dica>Clique para olhar · WASD anda · Shift corre · V troca 1ª/3ª pessoa · P muda a pintura · roda afasta a câmera · E entra na sala (na porta) ou pega o documento · M música · H esconde</div>
 <div id=mira></div>
 <div id=pega></div>
 <div id=livro><button class=seta id=ant title="página anterior">‹</button><div class=folhas><div class=pag id=pe></div><div class=pag id=pd></div></div><button class=seta id=prox title="próxima página">›</button><button id=devolve>devolver à mesa (E)</button></div>
-<div id=carregando>Misturando a tinta</div>
+<div id=carregando hidden>Misturando a tinta</div>
 
 <script type=importmap>{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
-<script type=module src=js/main.js></script>
+<script type=module>
+const q = new URLSearchParams(location.search);
+const temCurso = q.has('curso') || ['sala','ler','lousa','acende','previa'].some(k => q.has(k));
+const menu = document.getElementById('menu');
+const btnCurso = document.getElementById('btn-curso');
+const btnVoltar = document.getElementById('menu-voltar');
+const carregando = document.getElementById('carregando');
+
+if (temCurso) {
+  const atual = q.get('curso') || 'ccomp';
+  const cardAtual = menu.querySelector(`.menu-card[data-curso="${atual}"]`);
+  if (cardAtual) cardAtual.classList.add('ativo');
+  menu.hidden = true;
+  carregando.hidden = false;
+  btnCurso.hidden = false;
+  btnVoltar.hidden = false;
+  btnCurso.onclick = () => {
+    if (document.pointerLockElement) document.exitPointerLock();
+    menu.hidden = false;
+  };
+  btnVoltar.onclick = () => { menu.hidden = true; };
+  import('./js/main.js');
+} else {
+  document.getElementById('dica').hidden = true;
+  document.getElementById('mira').hidden = true;
+}
+</script>
 </html>
