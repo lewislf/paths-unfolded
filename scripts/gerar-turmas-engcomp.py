@@ -17,7 +17,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 T = os.path.join(RAIZ, '..', 'eng-comp')
 SAI = os.path.join(RAIZ, 'dados', 'eng-comp', 'turmas')
 COD_CSV = os.path.join(T, 'codigos-publicos.csv')
-ANOS = [str(a) for a in range(2005, 2027)]
+ANOS = [str(a) for a in range(2005, 2022)]
 os.makedirs(SAI, exist_ok=True)
 
 MED = medalhas()
